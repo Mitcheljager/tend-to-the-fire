@@ -5,6 +5,7 @@ public class FuelSpawner : MonoBehaviour {
     public GameObject[] fuelPrefabs;
     [Header("State")]
     public bool hasSpawnedFuel = false;
+    public float distanceToFire = 0f;
 
     private FuelSpawnersManager fuelSpawnersManager;
 

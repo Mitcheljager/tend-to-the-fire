@@ -2308979,13 +2308979,33 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fuel Spawners Manager
       objectReference: {fileID: 0}
+    - target: {fileID: 961530297700396978, guid: 099de480c2f833b4d9f21eb622c3e99b, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1493316335827134161, guid: 099de480c2f833b4d9f21eb622c3e99b, type: 3}
+      propertyPath: fire
+      value: 
+      objectReference: {fileID: 223037525}
+    - target: {fileID: 1493316335827134161, guid: 099de480c2f833b4d9f21eb622c3e99b, type: 3}
+      propertyPath: fuelSpawnCount
+      value: 500
+      objectReference: {fileID: 0}
     - target: {fileID: 1493316335827134161, guid: 099de480c2f833b4d9f21eb622c3e99b, type: 3}
       propertyPath: numberOfFuelSpawned
       value: 500
       objectReference: {fileID: 0}
     - target: {fileID: 1493316335827134161, guid: 099de480c2f833b4d9f21eb622c3e99b, type: 3}
       propertyPath: staggerSpawnPerCount
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 1493316335827134161, guid: 099de480c2f833b4d9f21eb622c3e99b, type: 3}
+      propertyPath: prioritizeWithinDistance
       value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 1493316335827134161, guid: 099de480c2f833b4d9f21eb622c3e99b, type: 3}
+      propertyPath: prioritizeWithinDistanceCount
+      value: 150
       objectReference: {fileID: 0}
     - target: {fileID: 8822237823227264872, guid: 099de480c2f833b4d9f21eb622c3e99b, type: 3}
       propertyPath: m_LocalPosition.x
