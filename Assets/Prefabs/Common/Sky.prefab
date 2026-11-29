@@ -311,7 +311,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 5997680884390279529}
+  m_Father: {fileID: 2768786500153265085}
   m_LocalEulerAnglesHint: {x: 50, y: -75, z: 0}
 --- !u!108 &4463523976227086056
 Light:
@@ -671,6 +671,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 7499539325751450708}
   - {fileID: 5997680884390279529}
   - {fileID: 4530225676660615059}
   - {fileID: 7786295079105837131}
@@ -880,7 +881,6 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 7499539325751450708}
   - {fileID: 5934877545236251484}
   m_Father: {fileID: 2768786500153265085}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -901,48 +901,48 @@ MonoBehaviour:
     m_Curve:
     - serializedVersion: 3
       time: 0
-      value: 0.9041138
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
+      value: 1
+      inSlope: -0.00014738765
+      outSlope: -0.00014738765
+      tangentMode: 34
       weightedMode: 0
       inWeight: 0
-      outWeight: 0
+      outWeight: 0.33333334
     - serializedVersion: 3
-      time: 0.02429089
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
+      time: 0.8282262
+      value: 0.9998779
+      inSlope: 0.00037247222
+      outSlope: 0.00037247222
+      tangentMode: 34
       weightedMode: 0
       inWeight: 0.33333334
       outWeight: 0.33333334
     - serializedVersion: 3
-      time: 0.9753688
-      value: 1
-      inSlope: 0
-      outSlope: 0
+      time: 0.866033
+      value: 0.99991167
+      inSlope: -0.18168233
+      outSlope: -0.18168233
       tangentMode: 0
       weightedMode: 0
-      inWeight: 0
-      outWeight: 0
+      inWeight: 0.33333334
+      outWeight: 1
     - serializedVersion: 3
       time: 1
-      value: 0.90414435
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
+      value: 0.10357052
+      inSlope: -6.6907616
+      outSlope: -6.6907616
+      tangentMode: 34
       weightedMode: 0
-      inWeight: 0
+      inWeight: 0.33333334
       outWeight: 0
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
   moonRotationTransform: {fileID: 5997680884390279529}
   moonLight: {fileID: 4463523976227086056}
-  rotateFrom: {x: -0.70710677, y: 0, z: 0, w: 0.70710677}
-  rotateMiddle: {x: 0.1305262, y: 0, z: 0, w: 0.9914449}
-  rotateTo: {x: 0.7933533, y: 0, z: 0, w: 0.6087614}
+  rotateFrom: {x: 0.04361953, y: 0, z: 0, w: -0.99904823}
+  rotateMiddle: {x: 0.34202012, y: 0, z: 0, w: 0.9396926}
+  rotateTo: {x: 0.7372773, y: 0, z: 0, w: 0.6755902}
   durationSeconds: 600
 --- !u!1 &8738250623209723479
 GameObject:
