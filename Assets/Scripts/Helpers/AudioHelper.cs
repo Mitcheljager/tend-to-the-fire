@@ -48,7 +48,7 @@ public class AudioHelper : MonoBehaviour {
         AudioClip randomClip = GetRandomPitchedClip();
 
         if (playAtPoint) {
-            AudioSource.PlayClipAtPoint(randomClip, transform.position, audioSource.volume);
+            PlayClipAtPoint(randomClip);
         } else {
             audioSource.PlayOneShot(randomClip);
         }
@@ -76,5 +76,17 @@ public class AudioHelper : MonoBehaviour {
         yield return new WaitForSeconds(delay);
 
         Play();
+    }
+
+    private void PlayClipAtPoint(AudioClip clip) {
+        GameObject copiedGameObject = GameObject.Instantiate(this.gameObject);
+        AudioSource copiedAudioSource = copiedGameObject.GetComponent<AudioSource>();
+
+        copiedGameObject.transform.position = transform.position;
+        copiedGameObject.transform.name = transform.name + " (AudioHelper PlayClipAtPoint)";
+
+        copiedAudioSource.PlayOneShot(clip);
+
+        Destroy(copiedGameObject, copiedAudioSource.clip.length);
     }
 }
