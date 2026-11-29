@@ -47,14 +47,11 @@ public class ReverbDistantAudio : MonoBehaviour {
 
     private void SetReverb() {
         float distance = Vector3.Distance(transform.position, playerState.transform.position);
-
-        if (distance > audioHelper.audioSource.maxDistance) return;
-
         float normalizedDistance = Mathf.Clamp01(distance / maxDistance);
 
-        Debug.Log(normalizedDistance);
-
         audioHelper.audioSource.pitch = audioHelper.maxPitch - (audioHelper.maxPitch - audioHelper.minPitch) * normalizedDistance;
+
+        if (distance > audioHelper.audioSource.maxDistance) return;
 
         foreach (var entry in reverbValues) {
             float normalizedValue = entry.Value.min + ((entry.Value.max - entry.Value.min) * normalizedDistance);
