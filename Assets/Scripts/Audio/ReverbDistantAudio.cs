@@ -1,11 +1,13 @@
 using UnityEngine;
 using System.Collections.Generic;
 
-[RequireComponent(typeof(AudioSource))]
+[RequireComponent(typeof(AudioHelper))]
 [RequireComponent(typeof(AudioReverbFilter))]
 public class ReverbDistantAudio : MonoBehaviour {
+    public float maxDistance = 30f;
+
     private PlayerState playerState;
-    private AudioSource audioSource;
+    private AudioHelper audioHelper;
     private AudioReverbFilter reverbFilter;
 
     private class PropertyRange {
@@ -32,22 +34,27 @@ public class ReverbDistantAudio : MonoBehaviour {
 
     void Start() {
         playerState = FindAnyObjectByType<PlayerState>();
-        audioSource = GetComponent<AudioSource>();
+        audioHelper = GetComponent<AudioHelper>();
         reverbFilter = GetComponent<AudioReverbFilter>();
+
+        SetReverb();
     }
 
     void Update() {
         // Only set while not playing to avoid the sound shifting as it plays
-        if (!audioSource.isPlaying || audioSource.loop) SetReverb();
+        if (!audioHelper.audioSource.isPlaying || audioHelper.audioSource.loop) SetReverb();
     }
 
     private void SetReverb() {
-        float maxDistance = 30f;
         float distance = Vector3.Distance(transform.position, playerState.transform.position);
 
-        if (distance > audioSource.maxDistance) return;
+        if (distance > audioHelper.audioSource.maxDistance) return;
 
         float normalizedDistance = Mathf.Clamp01(distance / maxDistance);
+
+        Debug.Log(normalizedDistance);
+
+        audioHelper.audioSource.pitch = audioHelper.maxPitch - (audioHelper.maxPitch - audioHelper.minPitch) * normalizedDistance;
 
         foreach (var entry in reverbValues) {
             float normalizedValue = entry.Value.min + ((entry.Value.max - entry.Value.min) * normalizedDistance);
