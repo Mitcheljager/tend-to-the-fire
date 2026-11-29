@@ -1,20 +1,42 @@
 using UnityEngine;
+using System.Collections.Generic;
 
 public class EnemyAudio : MonoBehaviour {
     public EnemyNavigation enemyNavigation;
-    public AudioHelper audioHelperFollowing;
+    public AudioHelper[] audioHelpersFollowing;
+    public AudioHelper[] audioHelpersDetect;
     public float followingAudioMaxDistance = 50f;
     public float followingAudioLerpSpeed = 1f;
 
-    private float initialFollowingAudioMaxDistance = 0f;
+    private List<float> initialFollowingAudioMaxDistances;
+
+    private bool hasStoppedFollowing = true;
 
     void Start() {
-        initialFollowingAudioMaxDistance = audioHelperFollowing.audioSource.maxDistance;
+        foreach(AudioHelper audioHelper in audioHelpersFollowing) {
+            initialFollowingAudioMaxDistances.Add(audioHelper.audioSource.maxDistance);
+        }
     }
 
     void Update() {
-        float followingAudioMaxRangeTarget = enemyNavigation.isFollowingPlayer ? followingAudioMaxDistance : initialFollowingAudioMaxDistance;
+        int index = 0;
 
-        audioHelperFollowing.audioSource.maxDistance = Mathf.Lerp(audioHelperFollowing.audioSource.maxDistance, followingAudioMaxRangeTarget, followingAudioLerpSpeed * Time.deltaTime);
+        foreach(AudioHelper audioHelper in audioHelpersFollowing) {
+            float followingAudioMaxRangeTarget = enemyNavigation.isFollowingPlayer ? followingAudioMaxDistance : initialFollowingAudioMaxDistances[index];
+            audioHelper.audioSource.maxDistance = Mathf.Lerp(audioHelper.audioSource.maxDistance, followingAudioMaxRangeTarget, followingAudioLerpSpeed * Time.deltaTime);
+            index++;
+        }
+
+        if (enemyNavigation.isFollowingPlayer && hasStoppedFollowing) {
+            foreach(AudioHelper audioHelper in audioHelpersDetect) {
+                audioHelper.PlayRandomClip();
+            }
+
+            hasStoppedFollowing = false;
+        }
+
+        if (!enemyNavigation.isFollowingPlayer && !hasStoppedFollowing) {
+            hasStoppedFollowing = true;
+        }
     }
 }
