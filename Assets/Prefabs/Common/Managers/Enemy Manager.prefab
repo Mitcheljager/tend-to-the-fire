@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 452150160363685577}
   - component: {fileID: 5558480631079472735}
+  - component: {fileID: 5102956906288049705}
   m_Layer: 0
   m_Name: Enemy Manager
   m_TagString: Untagged
@@ -44,7 +45,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d67c066b374085d4ab56c0d6eab76e08, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemySpawner
-  maxRadius: 20
   ignoreViewAngleFromDistance: 50
   spawnDistanceFromFloor: 0.5
   maxNumberOfEnemies: 500
@@ -53,3 +53,17 @@ MonoBehaviour:
     m_Bits: 8
   enemyPrefab: {fileID: 5034556932203097326, guid: 2caceba9582a0f74ca5ada296a57d5cc, type: 3}
   enemies: []
+--- !u!114 &5102956906288049705
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1526918007694740206}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27fdfac50e5cc044091aecca647ae096, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyDebug
+  debugTextPrefab: {fileID: 619680822459310335, guid: 2013b3b3d3dfd2542a074b7f57591f9d, type: 3}
+  debugUIParent: {fileID: 0}
