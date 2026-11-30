@@ -3,12 +3,16 @@ using System.Collections.Generic;
 
 [RequireComponent(typeof(AudioHelper))]
 [RequireComponent(typeof(AudioReverbFilter))]
+[RequireComponent(typeof(AudioLowPassFilter))]
 public class ReverbDistantAudio : MonoBehaviour {
     public float maxDistance = 30f;
+    [Header("Low pass")]
+    public Vector2 lowPassRange = new(1500, 22000);
 
     private PlayerState playerState;
     private AudioHelper audioHelper;
     private AudioReverbFilter reverbFilter;
+    private AudioLowPassFilter lowpassFilter;
 
     private class PropertyRange {
         public float min;
@@ -36,6 +40,7 @@ public class ReverbDistantAudio : MonoBehaviour {
         playerState = FindAnyObjectByType<PlayerState>();
         audioHelper = GetComponent<AudioHelper>();
         reverbFilter = GetComponent<AudioReverbFilter>();
+        lowpassFilter = GetComponent<AudioLowPassFilter>();
 
         SetReverb();
     }
@@ -57,5 +62,7 @@ public class ReverbDistantAudio : MonoBehaviour {
             float normalizedValue = entry.Value.min + ((entry.Value.max - entry.Value.min) * normalizedDistance);
             typeof(AudioReverbFilter).GetProperty(entry.Key).SetValue(reverbFilter, normalizedValue);
         }
+
+        lowpassFilter.cutoffFrequency = lowPassRange.y - (lowPassRange.y - lowPassRange.x) * normalizedDistance;
     }
 }
