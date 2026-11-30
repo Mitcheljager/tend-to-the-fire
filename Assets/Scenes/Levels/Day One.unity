@@ -1471920,6 +1471920,7 @@ GameObject:
   - component: {fileID: 1329720464}
   - component: {fileID: 1329720463}
   - component: {fileID: 1329720465}
+  - component: {fileID: 1329720466}
   m_Layer: 16
   m_Name: Detect
   m_TagString: Untagged
@@ -1471960,7 +1471961,7 @@ MonoBehaviour:
   playAtPoint: 1
   avoidRepeats: 0
   audioClips:
-  - {fileID: 8300000, guid: 7b32c5a1fbf971d41886fc6d457ad5c1, type: 3}
+  - {fileID: 8300000, guid: bd917a39d036294468edc0576b5afa79, type: 3}
   audioSource: {fileID: 1329720464}
   pitchMultiplier: 1
 --- !u!82 &1329720464
@@ -1471974,7 +1471975,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 2093394117744487455, guid: c80f57c2c511f534e9b8f41aab8ad4d1, type: 2}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 4ef15c60e7d46f64da7f51aaf5423152, type: 3}
+  m_Resource: {fileID: 8300000, guid: bd917a39d036294468edc0576b5afa79, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
@@ -1471985,7 +1471986,7 @@ AudioSource:
   Priority: 128
   DopplerLevel: 1
   MinDistance: 1
-  MaxDistance: 100
+  MaxDistance: 50
   Pan2D: 0
   rolloffMode: 2
   BypassEffects: 0
@@ -1471997,24 +1471998,15 @@ AudioSource:
     - serializedVersion: 3
       time: 0
       value: 1
-      inSlope: -0.57318485
-      outSlope: -0.57318485
+      inSlope: -3.2247167
+      outSlope: -3.2247167
       tangentMode: 0
       weightedMode: 0
       inWeight: 0.33333334
-      outWeight: 0.69450194
-    - serializedVersion: 3
-      time: 0.34136385
-      value: 0.76310426
-      inSlope: -0.49474818
-      outSlope: -0.49474818
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.9065764
-      outWeight: 0.33333334
+      outWeight: 0.087533146
     - serializedVersion: 3
       time: 1
-      value: 0
+      value: 0.025177002
       inSlope: -0.12277981
       outSlope: -0.12277981
       tangentMode: 0
@@ -1472091,7 +1472083,20 @@ AudioReverbFilter:
   m_RoomLF: 0
   m_LFReference: 250
   m_ReflectionsDelay: 0
-  m_ReverbPreset: 16
+  m_ReverbPreset: 27
+--- !u!114 &1329720466
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1329720461}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 83d5bc08e47b82e43b892300df50f4e8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ReverbDistantAudio
+  maxDistance: 50
 --- !u!1001 &1329739027
 PrefabInstance:
   m_ObjectHideFlags: 0
