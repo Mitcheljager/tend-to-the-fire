@@ -25,15 +25,15 @@ public class ReverbDistantAudio : MonoBehaviour {
     }
 
     private readonly Dictionary<string, PropertyRange> reverbValues = new() {
-        { "decayHFRatio", new PropertyRange(1f, 0.2f) },
+        { "decayHFRatio", new PropertyRange(1f, 0.3f) },
         { "decayTime", new PropertyRange(1f, 10f) },
         { "density", new PropertyRange(0f, 100f) },
         { "diffusion", new PropertyRange(0f, 100f) },
-        { "reflectionsLevel", new PropertyRange(-2600f, 0f) },
+        { "reflectionsLevel", new PropertyRange(-2600f, -400f) },
         { "reverbDelay", new PropertyRange(0.011f, 0.03f) },
-        { "reverbLevel", new PropertyRange(0f, 2000f) },
-        { "room", new PropertyRange(-10000f, 0f) },
-        { "roomHF", new PropertyRange(-10000f, 0f) },
+        { "reverbLevel", new PropertyRange(0f, 1000f) },
+        { "room", new PropertyRange(-10000f, -1000f) },
+        { "roomHF", new PropertyRange(-10000f, -1000f) },
     };
 
     void Start() {

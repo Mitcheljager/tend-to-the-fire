@@ -552,7 +552,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ReverbDistantAudio
   maxDistance: 50
-  lowPassRange: {x: 1000, y: 22000}
+  lowPassRange: {x: 2500, y: 22000}
 --- !u!1 &7350585064757892569
 GameObject:
   m_ObjectHideFlags: 0
