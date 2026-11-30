@@ -31,7 +31,7 @@ public class ReverbDistantAudio : MonoBehaviour {
         { "diffusion", new PropertyRange(0f, 100f) },
         { "reflectionsLevel", new PropertyRange(-2600f, 0f) },
         { "reverbDelay", new PropertyRange(0.011f, 0.03f) },
-        { "reverbLevel", new PropertyRange(200f, -2f) },
+        { "reverbLevel", new PropertyRange(0f, 2000f) },
         { "room", new PropertyRange(-10000f, 0f) },
         { "roomHF", new PropertyRange(-10000f, 0f) },
     };
