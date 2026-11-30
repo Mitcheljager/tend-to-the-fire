@@ -8,7 +8,7 @@ public class EnemyAudio : MonoBehaviour {
     public float followingAudioMaxDistance = 50f;
     public float followingAudioLerpSpeed = 1f;
 
-    private List<float> initialFollowingAudioMaxDistances;
+    private List<float> initialFollowingAudioMaxDistances = new();
 
     private bool hasStoppedFollowing = true;
 
