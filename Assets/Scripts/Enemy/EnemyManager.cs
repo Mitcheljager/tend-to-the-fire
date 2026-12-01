@@ -39,8 +39,10 @@ public class EnemyManager : MonoBehaviour {
         playerState = FindFirstObjectByType<PlayerState>();
         playerCamera = FindFirstObjectByType<PlayerCamera>();
         playerFocus = FindFirstObjectByType<PlayerFocus>();
+    }
 
-        StartCoroutine(RepeatedlySpawnEnemies());
+    private void Update() {
+        SpawnEnemiesWhenAllowed();
     }
 
     private void SpawnEnemy() {
@@ -86,6 +88,13 @@ public class EnemyManager : MonoBehaviour {
         while(enemies.Count > 0) {
             DespawnEnemy(enemies[0]);
         }
+    }
+
+    private void SpawnEnemiesWhenAllowed() {
+        if (enemies.Count >= maxNumberOfEnemies) return;
+        if (playerState.isInTotalSafetyRange) return;
+
+        SpawnEnemy();
     }
 
     public Vector3 FindRandomPositionOutsideOfFire() {
@@ -158,16 +167,5 @@ public class EnemyManager : MonoBehaviour {
         }
 
         return position;
-    }
-
-    private IEnumerator RepeatedlySpawnEnemies() {
-        while (true) {
-            yield return new WaitForSeconds(0.1f);
-
-            if (enemies.Count >= maxNumberOfEnemies) continue;
-            if (playerState.isInTotalSafetyRange) continue;
-
-            SpawnEnemy();
-        }
     }
 }
