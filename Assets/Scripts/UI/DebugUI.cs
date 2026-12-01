@@ -3,9 +3,10 @@ using TMPro;
 using System.Collections.Generic;
 
 #if UNITY_EDITOR
-public class EnemyDebug : MonoBehaviour {
+public class DebugUI : MonoBehaviour {
     public GameObject debugTextPrefab;
     public Transform debugUIParent;
+    public TMP_Text playerStateText;
 
     private bool isVisible = false;
 
@@ -32,6 +33,8 @@ public class EnemyDebug : MonoBehaviour {
 
     private void Show() {
         isVisible = true;
+
+        playerStateText.text = $"isInStasis: {playerState.isInStasis}\nisInTotalSafetyRange: {playerState.isInTotalSafetyRange}\nisDead: {playerState.isDead}";
 
         while(debugUIObjectsPerEnemy.Count < enemyManager.enemies.Count) {
             GameObject instantiatedObject = Instantiate(debugTextPrefab);
@@ -64,6 +67,8 @@ public class EnemyDebug : MonoBehaviour {
 
     private void Hide() {
         isVisible = false;
+
+        playerStateText.text = "";
 
         while (debugUIObjectsPerEnemy.Count > 0) {
             GameObject.Destroy(debugUIObjectsPerEnemy[0]);

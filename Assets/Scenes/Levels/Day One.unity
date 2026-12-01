@@ -1686766,8 +1686766,8 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2777865140948759481, guid: e4cd96978efe5bb4b809455b41a76c3c, type: 3}
   m_PrefabInstance: {fileID: 1530537526}
   m_PrefabAsset: {fileID: 0}
---- !u!4 &1530550025 stripped
-Transform:
+--- !u!224 &1530550025 stripped
+RectTransform:
   m_CorrespondingSourceObject: {fileID: 6387628906840013859, guid: db0bf378ddeaba74face23fe91400a06, type: 3}
   m_PrefabInstance: {fileID: 5560460009779289262}
   m_PrefabAsset: {fileID: 0}
@@ -2375241,7 +2375241,8 @@ PrefabInstance:
       propertyPath: spawnDistanceFromFloor
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 5102956906288049705, guid: 6d2b6a67d439d69409803f3bba986d64, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 452150160363685577, guid: 6d2b6a67d439d69409803f3bba986d64, type: 3}
