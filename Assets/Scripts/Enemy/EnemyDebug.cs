@@ -11,7 +11,7 @@ public class EnemyDebug : MonoBehaviour {
 
     private EnemyManager enemyManager;
     private PlayerState playerState;
-    private List<GameObject> debugUIObjectsPerEnemy;
+    private List<GameObject> debugUIObjectsPerEnemy = new();
 
     void Start() {
         enemyManager = FindFirstObjectByType<EnemyManager>();
