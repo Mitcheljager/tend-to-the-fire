@@ -389372,6 +389372,10 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 6459296765864359991, guid: 6b2e21440f856834ca7b698ce3677fb1, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8245429270347958207, guid: 6b2e21440f856834ca7b698ce3677fb1, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
       value: 0
@@ -2375865,6 +2375869,10 @@ PrefabInstance:
       value: 1.5
       objectReference: {fileID: 0}
     - target: {fileID: 741477104989688780, guid: 5eb5299fd00a5db4ba0cbb1e9ae05d7e, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 917727002412838681, guid: 5eb5299fd00a5db4ba0cbb1e9ae05d7e, type: 3}
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
