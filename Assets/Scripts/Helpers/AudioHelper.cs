@@ -47,6 +47,8 @@ public class AudioHelper : MonoBehaviour {
     private void Play() {
         AudioClip randomClip = GetRandomPitchedClip();
 
+        if (randomClip == null) return;
+
         if (playAtPoint) {
             PlayClipAtPoint(randomClip);
         } else {
