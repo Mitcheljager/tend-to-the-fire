@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4562007826949783455}
   - component: {fileID: 4416894613657350853}
+  - component: {fileID: 5016123378434314638}
   m_Layer: 0
   m_Name: Radio Button Group
   m_TagString: Untagged
@@ -52,7 +53,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RadioButtonGroup
   key: 12
   saveToUserSettings: 1
+  defaultValue: 0
   audioHelperOnChange: {fileID: 0}
+--- !u!114 &5016123378434314638
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1644231897976043081}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36fb01815fe82f645ad23f67dc37ea90, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScrollAnchor
 --- !u!1 &3371363460008763034
 GameObject:
   m_ObjectHideFlags: 0

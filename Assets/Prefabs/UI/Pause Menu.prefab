@@ -257,6 +257,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4982335489914666951}
   - component: {fileID: 1493616492627223375}
+  - component: {fileID: 8747404899885588431}
   m_Layer: 0
   m_Name: Binds
   m_TagString: Untagged
@@ -317,6 +318,18 @@ MonoBehaviour:
   m_ChildScaleWidth: 0
   m_ChildScaleHeight: 0
   m_ReverseArrangement: 0
+--- !u!114 &8747404899885588431
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1815292140783695702}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36fb01815fe82f645ad23f67dc37ea90, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScrollAnchor
 --- !u!1 &1874105969261578102
 GameObject:
   m_ObjectHideFlags: 0
@@ -1904,6 +1917,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UINavigation
   UIScreenManager: {fileID: 8725650846447862127}
+  scrollPadding: 200
 --- !u!114 &1126140416502716141
 MonoBehaviour:
   m_ObjectHideFlags: 0
