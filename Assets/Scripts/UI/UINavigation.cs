@@ -62,6 +62,9 @@ public class UINavigation : MonoBehaviour {
     }
 
     private void SetCurrentSelectedOnIndex(int index) {
+        if (index < 0) return;
+        if (index > allValidUIElements.Count - 1) return;
+
         currentSelectedIndex = index;
         EventSystem.current.SetSelectedGameObject(allValidUIElements[index]);
     }
