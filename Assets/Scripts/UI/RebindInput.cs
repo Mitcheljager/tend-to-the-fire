@@ -62,6 +62,10 @@ public class RebindInput : MonoBehaviour {
     private IEnumerator DelayIsAwaitingBinding() {
         yield return new WaitForEndOfFrame();
 
+        while(new Controls().keyboard.anyKey.IsPressed()) {
+            yield return new WaitForEndOfFrame();
+        }
+
         isAwaitingBinding = true;
     }
 }
