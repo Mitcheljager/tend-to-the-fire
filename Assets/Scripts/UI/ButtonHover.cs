@@ -19,13 +19,25 @@ public class ButtonHover : MonoBehaviour, IPointerEnterHandler, IPointerExitHand
         Reset();
     }
 
+    void Update() {
+        if (EventSystem.current.currentSelectedGameObject == gameObject) {
+            Set();
+        } else {
+            Reset();
+        }
+    }
+
     public void OnPointerEnter(PointerEventData eventData) {
-        textElement.color = hoverColor;
-        transform.localScale = hoverScale;
+        EventSystem.current.SetSelectedGameObject(gameObject);
     }
 
     public void OnPointerExit(PointerEventData eventData) {
-        Reset();
+        EventSystem.current.SetSelectedGameObject(EventSystem.current.firstSelectedGameObject);
+    }
+
+    private void Set() {
+        textElement.color = hoverColor;
+        transform.localScale = hoverScale;
     }
 
     private void Reset() {

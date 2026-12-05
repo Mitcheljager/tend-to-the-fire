@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.EventSystems;
 
-public class ShowObjectOnHover : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler {
+public class ShowObjectOnHover : MonoBehaviour {
     public GameObject hoverObject;
 
     void OnEnable() {
@@ -12,12 +12,11 @@ public class ShowObjectOnHover : MonoBehaviour, IPointerEnterHandler, IPointerEx
         hoverObject.SetActive(false);
     }
 
-    public void OnPointerEnter(PointerEventData eventData) {
-        hoverObject.SetActive(true);
-    }
-
-    public void OnPointerExit(PointerEventData eventData) {
-        if (!eventData.fullyExited) return;
-        hoverObject.SetActive(false);
+    void Update() {
+        if (EventSystem.current.currentSelectedGameObject == gameObject) {
+            hoverObject.SetActive(true);
+        } else {
+            hoverObject.SetActive(false);
+        }
     }
 }

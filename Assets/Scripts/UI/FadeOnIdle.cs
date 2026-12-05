@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 public class FadeOnIdle : MonoBehaviour {
     public float idleSeconds = 3f;

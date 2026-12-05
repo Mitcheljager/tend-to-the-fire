@@ -54,6 +54,7 @@ MonoBehaviour:
   text: {fileID: 2857602748561585820}
   key: 14
   defaultBinding: 
+  allowMouse: 1
 --- !u!1 &7471212453878361346
 GameObject:
   m_ObjectHideFlags: 0
