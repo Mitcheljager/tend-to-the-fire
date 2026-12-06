@@ -103,7 +103,8 @@ MonoBehaviour:
   - {fileID: -7566713898443293910}
   - {fileID: 1409882437071858169}
   - {fileID: 1572648141704449640}
-  m_RendererFeatureMap: ad6b866f10d7b46c2abb46aecca1fd96f9e9ba4c9be8901368cef812272bd315
+  - {fileID: 7216480469906574256}
+  m_RendererFeatureMap: ad6b866f10d7b46c2abb46aecca1fd96f9e9ba4c9be8901368cef812272bd315b04b53b9c0162664
   m_UseNativeRenderPass: 1
   xrSystemData: {fileID: 0}
   postProcessData: {fileID: 11400000, guid: 41439944d30ece34e96484bdb6645b55, type: 2}
@@ -248,6 +249,26 @@ MonoBehaviour:
   _palette:
     enabled: 0
     value: {fileID: 2800000, guid: 7fe9fcc41cc29894c88f5d2dadbcaa3a, type: 3}
+--- !u!114 &7216480469906574256
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b00045f12942b46c698459096c89274e, type: 3}
+  m_Name: FullScreenPassRendererFeature
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.FullScreenPassRendererFeature
+  m_Active: 0
+  injectionPoint: 450
+  fetchColorBuffer: 0
+  requirements: 0
+  passMaterial: {fileID: 2100000, guid: 3e2304d19985fb7409874e53f47632b9, type: 2}
+  passIndex: 0
+  bindDepthStencilAttachment: 0
+  m_Version: 1
 --- !u!114 &7833122117494664109
 MonoBehaviour:
   m_ObjectHideFlags: 0

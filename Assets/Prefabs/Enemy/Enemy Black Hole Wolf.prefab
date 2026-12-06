@@ -148,8 +148,8 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.47012788, y: 0.47012794, z: 0.47012794}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 0.4, y: 0.4, z: 0.4}
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 2450020321518436152}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -337,6 +337,66 @@ MonoBehaviour:
   - {fileID: 8300000, guid: 2bb16d355db69684097c519148311d80, type: 3}
   audioSource: {fileID: 1039418784575266621}
   pitchMultiplier: 1
+--- !u!1 &3889180097728055692
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 597592938358722762}
+  - component: {fileID: 4689985121505515309}
+  - component: {fileID: 5436507994172583665}
+  m_Layer: 16
+  m_Name: Black Hole
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &597592938358722762
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3889180097728055692}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.24080332, y: 0.113286376, z: 0.02831246, w: 0.9635239}
+  m_LocalPosition: {x: 0, y: 0.678, z: 0.289}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2450020321518436152}
+  m_Father: {fileID: 2137870374999421925}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4689985121505515309
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3889180097728055692}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 400d3db63634f8045ac829c977426c13, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FaceCamera
+  keepY: 0
+--- !u!114 &5436507994172583665
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3889180097728055692}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 000ba9cf42b58414cac310d56de8c357, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AttachToBone
+  boneTransform: {fileID: 4748407788195846305}
 --- !u!1 &6324646447933766152
 GameObject:
   m_ObjectHideFlags: 0
@@ -768,10 +828,8 @@ GameObject:
   - component: {fileID: 2450020321518436152}
   - component: {fileID: 8620554656435356345}
   - component: {fileID: 7803814516172530874}
-  - component: {fileID: 2603481181345963232}
-  - component: {fileID: 4066959589635385458}
   m_Layer: 16
-  m_Name: Black Hole
+  m_Name: Material Plane
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -785,14 +843,14 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 9123351308638099765}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.6580583, y: -0.0000016785406, z: -0.000001466967, w: 0.75296694}
-  m_LocalPosition: {x: 0, y: 0.635, z: 0.385}
-  m_LocalScale: {x: 0.9, y: 0.9, z: 0.9}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1.5999999, y: 1.5999999, z: 1.5999999}
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 7079398998778969847}
-  m_Father: {fileID: 2137870374999421925}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_Father: {fileID: 597592938358722762}
+  m_LocalEulerAnglesHint: {x: 9, y: 0, z: 0}
 --- !u!33 &8620554656435356345
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -849,40 +907,6 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!135 &2603481181345963232
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9123351308638099765}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.5
-  m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &4066959589635385458
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9123351308638099765}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 000ba9cf42b58414cac310d56de8c357, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::AttachToBone
-  boneTransform: {fileID: 4748407788195846305}
 --- !u!1001 &1882932053802390542
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1155,7 +1179,7 @@ PrefabInstance:
       addedObject: {fileID: 2250192902447338264}
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 0f4d2cc9a080fa34eb33374e21eacf0b, type: 3}
       insertIndex: 2
-      addedObject: {fileID: 2450020321518436152}
+      addedObject: {fileID: 597592938358722762}
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 0f4d2cc9a080fa34eb33374e21eacf0b, type: 3}
       insertIndex: 3
       addedObject: {fileID: 2963587031280662190}
@@ -1355,7 +1379,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1648578511446452575}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 805eb39793d18e946a53f4a9282bc52b, type: 3}
   m_Name: 
