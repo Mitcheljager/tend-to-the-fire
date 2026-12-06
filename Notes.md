@@ -10,6 +10,15 @@
 - Player fatigue as they run, causing their vision to narrow, can be regained by sitting at the fire
 - **Different animals per level**, wolf, deer, human?
 
+## Visuals and audio
+- Fullscreen shader pushing everything towards black hole of enemy
+- Black hole pulsates with sound waves of both black hole noise and sound it makes as it spots the player
+- Distorted sounds of wolf howls to match the wolf like appearance of the enemy
+- Distorted sounds leave long eerie tails that can be heard more clearly when focused
+- Sounds get more frequent and intense as the enemy chases the player
+- Distant pings can be heard periodically as the enemy searches for the player
+- These pings create visual ripples in the fullscreen shader and perhaps also in the vegetation winds, but perhaps that's better left unaffected. The black holes affect visuals, not the world.
+
 ## Story
 - Story is told through occassional text
 - Story is told through the main character talking to the player
