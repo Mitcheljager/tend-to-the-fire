@@ -43,8 +43,6 @@ public class UINavigation : MonoBehaviour {
         SetCurrentSelectedOnIndex(0);
 
         currentUIScreenScrollRect = UIScreenManager.currentUIScreen.gameObject.GetComponentInChildren<ScrollRect>();
-
-        Debug.Log(currentUIScreenScrollRect);
     }
 
     private void AddValidUIElementsToList(Transform target, List<GameObject> list) {
