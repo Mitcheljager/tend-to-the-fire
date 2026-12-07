@@ -1208,6 +1208,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0f4d2cc9a080fa34eb33374e21eacf0b, type: 3}
       insertIndex: -1
       addedObject: {fileID: 6203009352460225929}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0f4d2cc9a080fa34eb33374e21eacf0b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 523070757191918587}
   m_SourcePrefab: {fileID: 100100000, guid: 0f4d2cc9a080fa34eb33374e21eacf0b, type: 3}
 --- !u!4 &5517777274855591 stripped
 Transform:
@@ -1450,6 +1453,44 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 8
   slerpSpeed: 10
+--- !u!114 &523070757191918587
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1648578511446452575}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f9cbc130a197aee43b2aa43f7ab04af7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyFullscreenEffect
+  effectCenter: {fileID: 597592938358722762}
+  rendererMaterial: {fileID: 2100000, guid: 3e2304d19985fb7409874e53f47632b9, type: 2}
+  distanceStrengthCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 2.0120163
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 19.976357
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!4 &2137870374999421925 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 0f4d2cc9a080fa34eb33374e21eacf0b, type: 3}

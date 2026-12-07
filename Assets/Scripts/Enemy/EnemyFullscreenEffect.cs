@@ -14,12 +14,12 @@ public class EnemyFullscreenEffect : MonoBehaviour {
     private PropertyInfo property;
     private List<ScriptableRendererFeature> features = new();
 
-    void Update() {
-        ApplyEffectPosition();
-    }
-
     void OnDisable() {
         rendererMaterial.SetFloat("_Strength", 0f);
+    }
+
+    void Update() {
+        ApplyEffectPosition();
     }
 
     public void ApplyEffectPosition() {
