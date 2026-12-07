@@ -34,7 +34,7 @@ public class EnemyFullscreenEffect : MonoBehaviour {
                 float distance = Vector3.Distance(currentCamera.transform.position, transform.position);
                 float strength = distanceStrengthCurve.Evaluate(distance);
 
-                Vector2 screenPosition = currentCamera.WorldToScreenPoint(effectCenter.position);
+                Vector3 screenPosition = currentCamera.WorldToScreenPoint(effectCenter.position);
 
                 float normalizedX = 1f / Screen.width * screenPosition.x;
                 float normalizedY = 1f / Screen.height * screenPosition.y;

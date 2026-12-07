@@ -2167,7 +2167,7 @@
     "m_AlphaMode": 0,
     "m_RenderFace": 0,
     "m_AlphaClip": false,
-    "m_CastShadows": true,
+    "m_CastShadows": false,
     "m_ReceiveShadows": true,
     "m_DisableTint": false,
     "m_AdditionalMotionVectorMode": 0,
@@ -4187,8 +4187,8 @@
     "m_ObjectId": "6c6fb0c5f89f42a0b700148d49cca815",
     "m_Title": "Alpha + Color",
     "m_Position": {
-        "x": -1497.0,
-        "y": -119.0
+        "x": -1497.0001220703125,
+        "y": -118.9998779296875
     }
 }
 
@@ -6007,8 +6007,8 @@
     "m_ObjectId": "9b8a799b8fb44fe6bb6171563e7f5847",
     "m_Title": "Noise",
     "m_Position": {
-        "x": -3567.999755859375,
-        "y": -709.0
+        "x": -3568.0,
+        "y": -708.9998168945313
     }
 }
 
@@ -6775,8 +6775,8 @@
     "m_ObjectId": "b7308f4c6abd42369538bd26555d9aa1",
     "m_Title": "Shape",
     "m_Position": {
-        "x": -3216.999755859375,
-        "y": 336.9998779296875
+        "x": -3217.0,
+        "y": 337.0000915527344
     }
 }
 
@@ -7941,8 +7941,8 @@
     "m_ObjectId": "d4e7fe2bc1a14a808c3d26835aaa42e8",
     "m_Title": "Wavy Vertex",
     "m_Position": {
-        "x": -1501.9998779296875,
-        "y": -1340.0
+        "x": -1502.0,
+        "y": -1339.9998779296875
     }
 }
 

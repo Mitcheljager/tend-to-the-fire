@@ -439850,11 +439850,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2777865140948759481, guid: c03258b4230eafd4296a45c000e1c3dc, type: 3}
   m_PrefabInstance: {fileID: 380831449}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &381155893 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1648578511446452575, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
-  m_PrefabInstance: {fileID: 7502799217772161538}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &381156031
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1232256,6 +1232251,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Billboard Trees Group 2 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 7340180173314604675, guid: a50c268c55a0ee146aff79b5c1bdbaa6, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1235846,11 +1235845,6 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 2777865140948759481, guid: e4cd96978efe5bb4b809455b41a76c3c, type: 3}
   m_PrefabInstance: {fileID: 1109166548}
-  m_PrefabAsset: {fileID: 0}
---- !u!4 &1109182479 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 597592938358722762, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
-  m_PrefabInstance: {fileID: 7502799217772161538}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1109380998
 PrefabInstance:
@@ -1687189,7 +1687183,7 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5773186067482318515, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
   m_PrefabInstance: {fileID: 7502799217772161538}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 381155893}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 3b0e0687125fe98469d072ea2b1cf302, type: 3}
@@ -1849667,44 +1849661,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2137870374999421925, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
   m_PrefabInstance: {fileID: 7502799217772161538}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1673830551
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 381155893}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f9cbc130a197aee43b2aa43f7ab04af7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::EnemyFullscreenEffect
-  effectCenter: {fileID: 1109182479}
-  rendererMaterial: {fileID: 2100000, guid: 3e2304d19985fb7409874e53f47632b9, type: 2}
-  distanceStrengthCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 2.0120163
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0
-      outWeight: 0
-    - serializedVersion: 3
-      time: 19.976357
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0
-      outWeight: 0
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
 --- !u!4 &1673908189 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2253232221021769397, guid: c1134dc3c096e124099cb838533a7106, type: 3}
@@ -2173866,6 +2173822,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Billboard Tress Group 1 (33)
       objectReference: {fileID: 0}
+    - target: {fileID: 7340180173314604675, guid: 04ee1c39ddb9a2348830ebf92a05970b, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2375956,6 +2375916,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sky
       objectReference: {fileID: 0}
+    - target: {fileID: 4463523976227086056, guid: 5eb5299fd00a5db4ba0cbb1e9ae05d7e, type: 3}
+      propertyPath: m_Intensity
+      value: 0.065
+      objectReference: {fileID: 0}
     - target: {fileID: 4927659675034791549, guid: 5eb5299fd00a5db4ba0cbb1e9ae05d7e, type: 3}
       propertyPath: m_IsActive
       value: 1
@@ -2376093,6 +2376057,10 @@ PrefabInstance:
     - target: {fileID: 352562536449217846, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 143.35028
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: distanceStrengthCurve.m_Curve.Array.data[1].time
+      value: 29.978014
       objectReference: {fileID: 0}
     - target: {fileID: 597592938358722762, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
       propertyPath: m_LocalRotation.w
@@ -2376456,7 +2376424,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7639250809963787645, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
       propertyPath: m_Enabled
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7862305440111826042, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -2376515,14 +2376483,6 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9182608921279600046, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
-      propertyPath: runSpeed
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 9182608921279600046, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
-      propertyPath: baseSpeed
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 9182608921279600046, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
       propertyPath: m_Enabled
       value: 1
       objectReference: {fileID: 0}
@@ -2376569,10 +2376529,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 1648578511446452575, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1673830551}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
 --- !u!1001 &8054431292202749781
 PrefabInstance:

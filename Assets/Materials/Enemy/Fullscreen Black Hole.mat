@@ -96,7 +96,7 @@ Material:
     - _Cutoff: 0.5
     - _DetailAlbedoMapScale: 1
     - _DetailNormalMapScale: 1
-    - _Distance: 8.767322
+    - _Distance: 12.554358
     - _DstBlend: 0
     - _DstBlendAlpha: 0
     - _EnvironmentReflections: 1
@@ -104,7 +104,7 @@ Material:
     - _Fullscreen_BlendMode: 1
     - _Fullscreen_ColorBlendOperation: 0
     - _Fullscreen_DepthTest: 2
-    - _Fullscreen_DepthWrite: 0
+    - _Fullscreen_DepthWrite: 1
     - _Fullscreen_DstAlphaBlend: 10
     - _Fullscreen_DstColorBlend: 10
     - _Fullscreen_SrcAlphaBlend: 1
@@ -123,17 +123,18 @@ Material:
     - _SpecularHighlights: 1
     - _SrcBlend: 1
     - _SrcBlendAlpha: 1
-    - _Strength: 1.1895363
+    - _Strength: 1.2489599
     - _Surface: 0
+    - _Twirl: 0
     - _WorkflowMode: 1
     - _ZWrite: 1
     m_Colors:
     - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
-    - _Center: {r: 0.50103295, g: 0.50801104, b: 0, a: 0}
+    - _Center: {r: 0.37078825, g: 0.39282572, b: 0, a: 0}
     - _Color: {r: 1, g: 1, b: 1, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
-    - _Lerp: {r: 1, g: -1, b: 0, a: 0}
-    - _Position: {r: 868.2901, g: 421.14117, b: 0, a: 0}
+    - _Lerp: {r: 1, g: -0.75, b: 0, a: 0}
+    - _Position: {r: 642.57605, g: 325.65253, b: 11.229921, a: 0}
     - _Smoothstep: {r: 0, g: 0.75, b: 0, a: 0}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
   m_BuildTextureStacks: []
