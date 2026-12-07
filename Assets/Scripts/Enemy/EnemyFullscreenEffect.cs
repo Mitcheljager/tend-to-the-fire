@@ -42,6 +42,7 @@ public class EnemyFullscreenEffect : MonoBehaviour {
                 rendererMaterial.SetFloat("_Distance", distance);
                 rendererMaterial.SetFloat("_Strength", strength);
                 rendererMaterial.SetVector("_Center", new Vector2(normalizedX, normalizedY));
+                rendererMaterial.SetVector("_Position", screenPosition);
             }
         }
     }
