@@ -2619,7 +2619,7 @@
     "m_Title": "UNFINISHED Effect center mask",
     "m_Position": {
         "x": -1209.0001220703125,
-        "y": 1541.0
+        "y": 1541.0001220703125
     }
 }
 
@@ -3466,7 +3466,7 @@
     "m_ObjectId": "333ffeba433341ce98c30a535d549858",
     "m_Title": "Effect type",
     "m_Position": {
-        "x": -2468.0,
+        "x": -2468.000244140625,
         "y": -355.0
     }
 }
@@ -4055,8 +4055,8 @@
     "m_ObjectId": "404c50138f1b4cf39f43738ca61250ad",
     "m_Title": "Effect center",
     "m_Position": {
-        "x": -2986.0,
-        "y": -632.9998779296875
+        "x": -2986.000244140625,
+        "y": -633.0
     }
 }
 
@@ -5670,7 +5670,7 @@
     "m_ObjectId": "7b072a2cd01b4621b3d9cd16fd082f9f",
     "m_Title": "Pinch UV (https://gamedev.stackexchange.com/questions/210251/creating-a-pinch-distortion-shader)",
     "m_Position": {
-        "x": -1222.9998779296875,
+        "x": -1223.0001220703125,
         "y": -1087.0
     }
 }
@@ -6475,8 +6475,8 @@
     "m_ObjectId": "92a7a0c1e28649f9a963204d78bda407",
     "m_Title": "Depth I haven't worked out yet",
     "m_Position": {
-        "x": 1121.99951171875,
-        "y": -976.9998779296875
+        "x": 1122.0,
+        "y": -977.0000610351563
     }
 }
 
@@ -7385,7 +7385,7 @@
     "m_Title": "Hide when facing away",
     "m_Position": {
         "x": -3383.000244140625,
-        "y": 299.00006103515627
+        "y": 299.0
     }
 }
 
@@ -8761,7 +8761,7 @@
     "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.CategoryData",
     "m_ObjectId": "dd4906995fee468485141747e2c1bc52",
-    "m_Name": "Pinch",
+    "m_Name": "Shape",
     "m_ChildObjectList": [
         {
             "m_Id": "468a81a7677a427d8235cdb1c77ea18d"
