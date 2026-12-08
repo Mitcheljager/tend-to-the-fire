@@ -8,6 +8,7 @@ using UnityEngine.Rendering.Universal;
 public class EnemyFullscreenEffect : MonoBehaviour {
     public Transform effectCenter;
     public Collider effectCollider;
+    public Renderer effectRenderer;
     public Material rendererMaterial;
     public AnimationCurve distanceStrengthCurve = new(new Keyframe(0f, 1f), new Keyframe(0.75f, 1f), new Keyframe(1f, 0f));
 
@@ -32,7 +33,7 @@ public class EnemyFullscreenEffect : MonoBehaviour {
 
         foreach (ScriptableRendererFeature feature in features) {
             if (feature.name == "Fullscreen Black Hole" && feature.isActive) {
-                float distance = Vector3.Distance(currentCamera.transform.position, transform.position);
+                float distance = Vector3.Distance(currentCamera.transform.position, effectRenderer.transform.position);
                 float strength = distanceStrengthCurve.Evaluate(distance);
 
                 // https://discussions.unity.com/t/how-to-get-points-from-a-sphere-that-are-only-visible-in-viewport-screen/914345/4
@@ -41,13 +42,21 @@ public class EnemyFullscreenEffect : MonoBehaviour {
                 // float apparentSize = Mathf.Sqrt(radius * radius - obscured * obscured);
 
                 // https://discussions.unity.com/t/world-size-to-screen-size/724640/4
-                Vector3 colliderMin = currentCamera.WorldToScreenPoint(effectCollider.bounds.min);
-                Vector3 colliderMax = currentCamera.WorldToScreenPoint(effectCollider.bounds.max);
-                colliderMin.x -= currentCamera.pixelRect.x;
-                colliderMin.y -= currentCamera.pixelRect.y;
-                colliderMax.x -= currentCamera.pixelRect.x;
-                colliderMax.y -= currentCamera.pixelRect.y;
-                float apparentSize = Mathf.Abs((colliderMax.y - colliderMin.y) / currentCamera.pixelHeight);
+                // Vector3 colliderMin = currentCamera.WorldToScreenPoint(effectCollider.bounds.min) - new Vector3(currentCamera.pixelRect.x, currentCamera.pixelRect.y, 0);
+                // Vector3 colliderMax = currentCamera.WorldToScreenPoint(effectCollider.bounds.max) - new Vector3(currentCamera.pixelRect.x, currentCamera.pixelRect.y, 0);
+                // float apparentSize = Mathf.Abs((colliderMax.y - colliderMin.y) / Screen.height);
+
+                // float radius = effectRenderer.bounds.extents.x / 2;
+                // float l = Mathf.Sqrt(Mathf.Pow(distance, 2) - Mathf.Pow(radius, 2));
+                // float t = Mathf.Asin(radius / distance);
+                // float h = l * Mathf.Cos(t);
+                // float rc = l * Mathf.Sin(t);
+                // float apparentSize = rc;
+
+                float top = currentCamera.WorldToScreenPoint(effectCenter.position + new Vector3(0f, effectRenderer.bounds.extents.y, 0f)).y;
+                float bottom = currentCamera.WorldToScreenPoint(effectCenter.position - new Vector3(0f, effectRenderer.bounds.extents.y, 0f)).y;
+                float relativeSize = (top - bottom) / 2f;
+                float apparentSize = 1f / Screen.height * relativeSize;
 
                 Vector3 screenPosition = currentCamera.WorldToScreenPoint(effectCenter.position);
 
