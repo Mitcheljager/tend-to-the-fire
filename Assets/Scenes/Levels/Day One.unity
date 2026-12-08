@@ -2376059,6 +2376059,10 @@ PrefabInstance:
       value: 143.35028
       objectReference: {fileID: 0}
     - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: effectCollider
+      value: 
+      objectReference: {fileID: 7502799217772161540}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
       propertyPath: distanceStrengthCurve.m_Curve.Array.data[0].time
       value: 0
       objectReference: {fileID: 0}
@@ -2376436,7 +2376440,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7639250809963787645, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
       propertyPath: m_Enabled
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7862305440111826042, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -2376495,6 +2376499,10 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9182608921279600046, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: baseSpeed
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9182608921279600046, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
       propertyPath: m_Enabled
       value: 1
       objectReference: {fileID: 0}
@@ -2376541,8 +2376549,37 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 9123351308638099765, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7502799217772161540}
   m_SourcePrefab: {fileID: 100100000, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+--- !u!1 &7502799217772161539 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 9123351308638099765, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+  m_PrefabInstance: {fileID: 7502799217772161538}
+  m_PrefabAsset: {fileID: 0}
+--- !u!135 &7502799217772161540
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7502799217772161539}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1001 &8054431292202749781
 PrefabInstance:
   m_ObjectHideFlags: 0
