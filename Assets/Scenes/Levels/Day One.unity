@@ -2376072,7 +2376072,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
       propertyPath: distanceStrengthCurve.m_Curve.Array.data[0].value
-      value: 10.018682
+      value: 0.99792767
       objectReference: {fileID: 0}
     - target: {fileID: 597592938358722762, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
       propertyPath: m_LocalRotation.w
