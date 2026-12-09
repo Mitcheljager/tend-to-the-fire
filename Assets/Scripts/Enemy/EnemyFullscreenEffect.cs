@@ -14,7 +14,7 @@ public class EnemyFullscreenEffect : MonoBehaviour {
 
     private ScriptableRenderer scriptableRenderer;
     private PropertyInfo property;
-    private List<ScriptableRendererFeature> features = new();
+    private ScriptableRendererFeature scriptableRendererFeature;
 
     void OnDisable() {
         rendererMaterial.SetFloat("_Strength", 0f);
@@ -31,51 +31,55 @@ public class EnemyFullscreenEffect : MonoBehaviour {
 
         if (scriptableRenderer == null) SetRenderer();
 
-        foreach (ScriptableRendererFeature feature in features) {
-            if (feature.name == "Fullscreen Black Hole" && feature.isActive) {
-                float distance = Vector3.Distance(currentCamera.transform.position, effectRenderer.transform.position);
-                float strength = distanceStrengthCurve.Evaluate(distance);
+        if (scriptableRendererFeature == null) return;
 
-                // https://discussions.unity.com/t/how-to-get-points-from-a-sphere-that-are-only-visible-in-viewport-screen/914345/4
-                // float radius = effectCenter.localScale.x;
-                // float obscured = radius * radius / distance;
-                // float apparentSize = Mathf.Sqrt(radius * radius - obscured * obscured);
+        float distance = Vector3.Distance(currentCamera.transform.position, effectRenderer.transform.position);
+        float strength = distanceStrengthCurve.Evaluate(distance);
 
-                // https://discussions.unity.com/t/world-size-to-screen-size/724640/4
-                // Vector3 colliderMin = currentCamera.WorldToScreenPoint(effectCollider.bounds.min) - new Vector3(currentCamera.pixelRect.x, currentCamera.pixelRect.y, 0);
-                // Vector3 colliderMax = currentCamera.WorldToScreenPoint(effectCollider.bounds.max) - new Vector3(currentCamera.pixelRect.x, currentCamera.pixelRect.y, 0);
-                // float apparentSize = Mathf.Abs((colliderMax.y - colliderMin.y) / Screen.height);
+        // https://discussions.unity.com/t/how-to-get-points-from-a-sphere-that-are-only-visible-in-viewport-screen/914345/4
+        // float radius = effectCenter.localScale.x;
+        // float obscured = radius * radius / distance;
+        // float apparentSize = Mathf.Sqrt(radius * radius - obscured * obscured);
 
-                // float radius = effectRenderer.bounds.extents.x / 2;
-                // float l = Mathf.Sqrt(Mathf.Pow(distance, 2) - Mathf.Pow(radius, 2));
-                // float t = Mathf.Asin(radius / distance);
-                // float h = l * Mathf.Cos(t);
-                // float rc = l * Mathf.Sin(t);
-                // float apparentSize = rc;
+        // https://discussions.unity.com/t/world-size-to-screen-size/724640/4
+        // Vector3 colliderMin = currentCamera.WorldToScreenPoint(effectCollider.bounds.min) - new Vector3(currentCamera.pixelRect.x, currentCamera.pixelRect.y, 0);
+        // Vector3 colliderMax = currentCamera.WorldToScreenPoint(effectCollider.bounds.max) - new Vector3(currentCamera.pixelRect.x, currentCamera.pixelRect.y, 0);
+        // float apparentSize = Mathf.Abs((colliderMax.y - colliderMin.y) / Screen.height);
 
-                float top = currentCamera.WorldToScreenPoint(effectCenter.position + new Vector3(0f, effectRenderer.bounds.extents.y, 0f)).y;
-                float bottom = currentCamera.WorldToScreenPoint(effectCenter.position - new Vector3(0f, effectRenderer.bounds.extents.y, 0f)).y;
-                float relativeSize = (top - bottom) / 2f;
-                float apparentSize = 1f / Screen.height * relativeSize;
+        // float radius = effectRenderer.bounds.extents.x / 2;
+        // float l = Mathf.Sqrt(Mathf.Pow(distance, 2) - Mathf.Pow(radius, 2));
+        // float t = Mathf.Asin(radius / distance);
+        // float h = l * Mathf.Cos(t);
+        // float rc = l * Mathf.Sin(t);
+        // float apparentSize = rc;
 
-                Vector3 screenPosition = currentCamera.WorldToScreenPoint(effectCenter.position);
+        float top = currentCamera.WorldToScreenPoint(effectCenter.position + new Vector3(0f, effectRenderer.bounds.extents.y, 0f)).y;
+        float bottom = currentCamera.WorldToScreenPoint(effectCenter.position - new Vector3(0f, effectRenderer.bounds.extents.y, 0f)).y;
+        float relativeSize = (top - bottom) / 2f;
+        float apparentSize = 1f / Screen.height * relativeSize;
 
-                float normalizedX = 1f / Screen.width * screenPosition.x;
-                float normalizedY = 1f / Screen.height * screenPosition.y;
-                Vector2 center = new Vector2(normalizedX, normalizedY);
+        Vector3 screenPosition = currentCamera.WorldToScreenPoint(effectCenter.position);
 
-                rendererMaterial.SetFloat("_Distance", distance);
-                rendererMaterial.SetFloat("_Strength", strength);
-                rendererMaterial.SetFloat("_Apparent_Size", apparentSize);
-                rendererMaterial.SetVector("_Center", center);
-                rendererMaterial.SetVector("_Position", screenPosition);
-            }
-        }
+        float normalizedX = 1f / Screen.width * screenPosition.x;
+        float normalizedY = 1f / Screen.height * screenPosition.y;
+        Vector2 center = new Vector2(normalizedX, normalizedY);
+
+        rendererMaterial.SetFloat("_Distance", distance);
+        rendererMaterial.SetFloat("_Strength", strength);
+        rendererMaterial.SetFloat("_Apparent_Size", apparentSize);
+        rendererMaterial.SetVector("_Center", center);
+        rendererMaterial.SetVector("_Position", screenPosition);
     }
 
     private void SetRenderer() {
         scriptableRenderer = (GraphicsSettings.currentRenderPipeline as UniversalRenderPipelineAsset).GetRenderer(0);
-        property = typeof(ScriptableRenderer).GetProperty("rendererFeatures", BindingFlags.NonPublic | BindingFlags.Instance);
-        features = property.GetValue(scriptableRenderer) as List<ScriptableRendererFeature>;
+        PropertyInfo property = typeof(ScriptableRenderer).GetProperty("rendererFeatures", BindingFlags.NonPublic | BindingFlags.Instance);
+        List<ScriptableRendererFeature> features = property.GetValue(scriptableRenderer) as List<ScriptableRendererFeature>;
+
+        foreach (ScriptableRendererFeature feature in features) {
+            if (feature.name == "Fullscreen Black Hole" && feature.isActive) {
+                scriptableRendererFeature = feature;
+            }
+        }
     }
 }

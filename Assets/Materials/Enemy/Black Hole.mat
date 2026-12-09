@@ -71,8 +71,8 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - Vector1_2E510540: 0.65
-    - Vector1_36874B96: 0.89
+    - Vector1_2E510540: 0.7
+    - Vector1_36874B96: 4.5
     - Vector1_DC2B334F: 0.5
     - _AlphaClip: 0
     - _AlphaToMask: 0
@@ -81,7 +81,7 @@ Material:
     - _BlendModePreserveSpecular: 0
     - _BumpScale: 1
     - _CastShadows: 1
-    - _Cull: 0
+    - _Cull: 2
     - _Cutoff: 0.5
     - _DstBlend: 10
     - _DstBlendAlpha: 10
@@ -93,7 +93,7 @@ Material:
     - _Metallic: 0
     - _OcclusionStrength: 1
     - _Outer_Ring: 1.55
-    - _Pulse_Speed: 2
+    - _Pulse_Speed: 0
     - _QueueControl: 0
     - _QueueOffset: 0
     - _Radius_Power: 0.2
