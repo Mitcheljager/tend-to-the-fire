@@ -44,19 +44,11 @@ public class AudioHelper : MonoBehaviour {
         }
     }
 
-    private void Play() {
-        AudioClip randomClip = GetRandomPitchedClip();
-
-        if (randomClip == null) return;
-
-        if (playAtPoint) {
-            PlayClipAtPoint(randomClip);
-        } else {
-            audioSource.PlayOneShot(randomClip);
-        }
+    public float GetRandomPitch() {
+        return Random.Range(minPitch, maxPitch) * pitchMultiplier;
     }
 
-    private AudioClip GetRandomPitchedClip() {
+    public AudioClip GetRandomClip() {
         if (audioClips.Length == 0) return null;
 
         int randomIndex = GetRandomClipIndex();
@@ -64,10 +56,24 @@ public class AudioHelper : MonoBehaviour {
             randomIndex = GetRandomClipIndex();
         }
 
-        audioSource.pitch = Random.Range(minPitch, maxPitch) * pitchMultiplier;
         lastIndex = randomIndex;
 
         return audioClips[randomIndex];
+    }
+
+    private void Play() {
+        float pitch = GetRandomPitch();
+        AudioClip randomClip = GetRandomClip();
+
+        if (randomClip == null) return;
+
+        audioSource.pitch = pitch;
+
+        if (playAtPoint) {
+            PlayClipAtPoint(randomClip);
+        } else {
+            audioSource.PlayOneShot(randomClip);
+        }
     }
 
     private int GetRandomClipIndex() {
@@ -87,6 +93,7 @@ public class AudioHelper : MonoBehaviour {
         copiedGameObject.transform.position = transform.position;
         copiedGameObject.transform.name = transform.name + " (AudioHelper PlayClipAtPoint)";
 
+        copiedAudioSource.clip = clip;
         copiedAudioSource.PlayOneShot(clip);
 
         Destroy(copiedGameObject, copiedAudioSource.clip.length);

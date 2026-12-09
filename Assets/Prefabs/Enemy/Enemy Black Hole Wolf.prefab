@@ -993,7 +993,8 @@ MonoBehaviour:
   delay: 0
   playAtPoint: 0
   avoidRepeats: 0
-  audioClips: []
+  audioClips:
+  - {fileID: 8300000, guid: 2bb16d355db69684097c519148311d80, type: 3}
   audioSource: {fileID: 323677951670850120}
   pitchMultiplier: 1
 --- !u!1 &9123351308638099765

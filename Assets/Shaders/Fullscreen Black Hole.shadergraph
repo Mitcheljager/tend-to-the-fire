@@ -190,9 +190,6 @@
             "m_Id": "69ef2ce013e747cdb8d03bb9b7091cf5"
         },
         {
-            "m_Id": "49fadec87683496aacc6b429d515220f"
-        },
-        {
             "m_Id": "a6294b8f6fd140a4884379a0fa2e39b2"
         },
         {
@@ -3208,7 +3205,7 @@
     "m_Title": "Effect center mask",
     "m_Position": {
         "x": -868.0,
-        "y": 1172.0
+        "y": 1171.999755859375
     }
 }
 
@@ -4364,8 +4361,8 @@
     "m_ObjectId": "333ffeba433341ce98c30a535d549858",
     "m_Title": "Effect type",
     "m_Position": {
-        "x": -2623.000244140625,
-        "y": -325.0
+        "x": -2623.0,
+        "y": -324.9999084472656
     }
 }
 
@@ -5118,8 +5115,8 @@
     "m_ObjectId": "404c50138f1b4cf39f43738ca61250ad",
     "m_Title": "Effect center",
     "m_Position": {
-        "x": -3296.000244140625,
-        "y": -1136.0001220703125
+        "x": -3296.0,
+        "y": -1136.0
     }
 }
 
@@ -5417,44 +5414,6 @@
         "e32": 0.0,
         "e33": 1.0
     }
-}
-
-{
-    "m_SGVersion": 0,
-    "m_Type": "UnityEditor.ShaderGraph.UVNode",
-    "m_ObjectId": "49fadec87683496aacc6b429d515220f",
-    "m_Group": {
-        "m_Id": "7b072a2cd01b4621b3d9cd16fd082f9f"
-    },
-    "m_Name": "UV",
-    "m_DrawState": {
-        "m_Expanded": true,
-        "m_Position": {
-            "serializedVersion": "2",
-            "x": -1062.0001220703125,
-            "y": -696.0000610351563,
-            "width": 145.00018310546876,
-            "height": 128.00018310546876
-        }
-    },
-    "m_Slots": [
-        {
-            "m_Id": "d60957c439024c7d9c1ac84880064940"
-        }
-    ],
-    "synonyms": [
-        "texcoords",
-        "coords",
-        "coordinates"
-    ],
-    "m_Precision": 0,
-    "m_PreviewExpanded": false,
-    "m_DismissedVersion": 0,
-    "m_PreviewMode": 0,
-    "m_CustomColors": {
-        "m_SerializableColors": []
-    },
-    "m_OutputChannel": 0
 }
 
 {
@@ -7217,7 +7176,7 @@
     "m_Title": "Alpha",
     "m_Position": {
         "x": -1197.0,
-        "y": 472.999755859375
+        "y": 472.99981689453127
     }
 }
 
@@ -7321,7 +7280,7 @@
     "m_Title": "Pinch UV (https://gamedev.stackexchange.com/questions/210251/creating-a-pinch-distortion-shader)",
     "m_Position": {
         "x": -1368.0,
-        "y": -1087.0001220703125
+        "y": -1087.0
     }
 }
 
@@ -8340,8 +8299,8 @@
     "m_ObjectId": "92a7a0c1e28649f9a963204d78bda407",
     "m_Title": "Depth I haven't worked out yet",
     "m_Position": {
-        "x": 1122.0,
-        "y": -977.0000610351563
+        "x": 1121.9998779296875,
+        "y": -977.0
     }
 }
 
@@ -9652,7 +9611,7 @@
     "m_ObjectId": "b47c124ff1924b4fbd068961f74827d8",
     "m_Title": "Hide when facing away",
     "m_Position": {
-        "x": -3513.000244140625,
+        "x": -3513.0,
         "y": 289.0
     }
 }
@@ -10826,31 +10785,6 @@
         "z": 0.0,
         "w": 0.0
     }
-}
-
-{
-    "m_SGVersion": 0,
-    "m_Type": "UnityEditor.ShaderGraph.Vector4MaterialSlot",
-    "m_ObjectId": "d60957c439024c7d9c1ac84880064940",
-    "m_Id": 0,
-    "m_DisplayName": "Out",
-    "m_SlotType": 1,
-    "m_Hidden": false,
-    "m_ShaderOutputName": "Out",
-    "m_StageCapability": 3,
-    "m_Value": {
-        "x": 0.0,
-        "y": 0.0,
-        "z": 0.0,
-        "w": 0.0
-    },
-    "m_DefaultValue": {
-        "x": 0.0,
-        "y": 0.0,
-        "z": 0.0,
-        "w": 0.0
-    },
-    "m_Labels": []
 }
 
 {
