@@ -1,3 +1,4 @@
+using System.Collections;
 using System.Collections.Generic;
 using System.Reflection;
 using UnityEngine;
@@ -11,10 +12,14 @@ public class EnemyFullscreenEffect : MonoBehaviour {
     public Renderer effectRenderer;
     public Material rendererMaterial;
     public AnimationCurve distanceStrengthCurve = new(new Keyframe(0f, 1f), new Keyframe(0.75f, 1f), new Keyframe(1f, 0f));
+    [Header("On detect")]
+    public float onDetectStrengthMultiplierDurationSeconds = 1f;
+    public AnimationCurve onDetectStrengthMultiplierCurve = new(new Keyframe(0f, 1f), new Keyframe(0.75f, 1f), new Keyframe(1f, 0f));
 
     private ScriptableRenderer scriptableRenderer;
     private PropertyInfo property;
     private ScriptableRendererFeature scriptableRendererFeature;
+    private float currentStrengthMultiplier = 1f;
 
     void OnDisable() {
         rendererMaterial.SetFloat("_Strength", 0f);
@@ -34,7 +39,7 @@ public class EnemyFullscreenEffect : MonoBehaviour {
         if (scriptableRendererFeature == null) return;
 
         float distance = Vector3.Distance(currentCamera.transform.position, effectRenderer.transform.position);
-        float strength = distanceStrengthCurve.Evaluate(distance);
+        float strength = distanceStrengthCurve.Evaluate(distance) * currentStrengthMultiplier;
 
         // https://discussions.unity.com/t/how-to-get-points-from-a-sphere-that-are-only-visible-in-viewport-screen/914345/4
         // float radius = effectCenter.localScale.x;
@@ -71,6 +76,10 @@ public class EnemyFullscreenEffect : MonoBehaviour {
         rendererMaterial.SetVector("_Position", screenPosition);
     }
 
+    public void PlayOnDetectCycle() {
+        StartCoroutine(OnDetectCycle());
+    }
+
     private void SetRenderer() {
         scriptableRenderer = (GraphicsSettings.currentRenderPipeline as UniversalRenderPipelineAsset).GetRenderer(0);
         PropertyInfo property = typeof(ScriptableRenderer).GetProperty("rendererFeatures", BindingFlags.NonPublic | BindingFlags.Instance);
@@ -80,6 +89,20 @@ public class EnemyFullscreenEffect : MonoBehaviour {
             if (feature.name == "Fullscreen Black Hole" && feature.isActive) {
                 scriptableRendererFeature = feature;
             }
+        }
+    }
+
+    private IEnumerator OnDetectCycle() {
+        float currentTimeSeconds = 0f;
+
+        while (currentTimeSeconds < onDetectStrengthMultiplierDurationSeconds) {
+            float normalizedTime = 1f / onDetectStrengthMultiplierDurationSeconds * currentTimeSeconds;
+
+            currentStrengthMultiplier = onDetectStrengthMultiplierCurve.Evaluate(normalizedTime);
+
+            currentTimeSeconds += Time.deltaTime;
+
+            yield return null;
         }
     }
 }

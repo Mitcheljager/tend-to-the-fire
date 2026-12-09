@@ -2376067,6 +2376067,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 7502799217772161542}
     - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierDurationSeconds
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
       propertyPath: distanceStrengthCurve.m_Curve.Array.data[0].time
       value: 0
       objectReference: {fileID: 0}
@@ -2376077,6 +2376081,186 @@ PrefabInstance:
     - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
       propertyPath: distanceStrengthCurve.m_Curve.Array.data[0].value
       value: 0.99792767
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.size
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[1].time
+      value: 0.09939808
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[2].time
+      value: 0.1994929
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[3].time
+      value: 0.29744512
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[4].time
+      value: 0.3988321
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[5].time
+      value: 0.49680406
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[6].time
+      value: 0.60175586
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[7].time
+      value: 0.6994965
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[8].time
+      value: 0.7975155
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[9].time
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[1].value
+      value: 1.2036566
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[2].value
+      value: 1.0004033
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[3].value
+      value: 1.1272924
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[4].value
+      value: 1.0029001
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[5].value
+      value: 1.0944465
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[6].value
+      value: 1.0028033
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[7].value
+      value: 1.0562643
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[8].value
+      value: 1.0024543
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[9].value
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[2].inSlope
+      value: -1.2055538
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[3].inSlope
+      value: -0.005045114
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[4].inSlope
+      value: -1.2012302
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[5].inSlope
+      value: 0.006413834
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[6].inSlope
+      value: -1.3774855
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[8].inSlope
+      value: 1.0846231
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[1].inWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[2].inWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[2].outSlope
+      value: -1.2055538
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[3].inWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[3].outSlope
+      value: -0.005045114
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[4].inWeight
+      value: 0.46230125
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[4].outSlope
+      value: -1.2012302
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[5].inWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[5].outSlope
+      value: 0.006413834
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[6].inWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[6].outSlope
+      value: -1.3774855
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[8].inWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[8].outSlope
+      value: 1.0846231
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[1].outWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[2].outWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[3].outWeight
+      value: 0.7504344
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[4].outWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[5].outWeight
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[6].outWeight
+      value: 0.4233798
+      objectReference: {fileID: 0}
+    - target: {fileID: 523070757191918587, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: onDetectStrengthMultiplierCurve.m_Curve.Array.data[8].outWeight
+      value: 0.46740037
       objectReference: {fileID: 0}
     - target: {fileID: 597592938358722762, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
       propertyPath: m_LocalRotation.w
@@ -2376456,7 +2376640,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7639250809963787645, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7862305440111826042, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -2376515,6 +2376699,10 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9182608921279600046, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+      propertyPath: runSpeed
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9182608921279600046, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
       propertyPath: baseSpeed
       value: 0
       objectReference: {fileID: 0}
@@ -2376565,37 +2376753,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 9123351308638099765, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 7502799217772161540}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
---- !u!1 &7502799217772161539 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 9123351308638099765, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
+--- !u!135 &7502799217772161540 stripped
+SphereCollider:
+  m_CorrespondingSourceObject: {fileID: 5349768936985200444, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}
   m_PrefabInstance: {fileID: 7502799217772161538}
   m_PrefabAsset: {fileID: 0}
---- !u!135 &7502799217772161540
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7502799217772161539}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.5
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &7502799217772161542 stripped
 MeshRenderer:
   m_CorrespondingSourceObject: {fileID: 7803814516172530874, guid: c2fc612929e714f4e807f029b1bfd434, type: 3}

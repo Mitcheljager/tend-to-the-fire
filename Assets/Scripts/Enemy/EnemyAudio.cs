@@ -3,6 +3,7 @@ using System.Collections.Generic;
 
 public class EnemyAudio : MonoBehaviour {
     public EnemyNavigation enemyNavigation;
+    public EnemyFullscreenEffect enemyFullscreenEffect;
     public AudioHelper[] audioHelpersFollowing;
     public AudioHelper[] audioHelpersDetect;
     public float followingAudioMaxDistance = 50f;
@@ -30,6 +31,8 @@ public class EnemyAudio : MonoBehaviour {
         if (enemyNavigation.isFollowingPlayer && hasStoppedFollowing) {
             foreach(AudioHelper audioHelper in audioHelpersDetect) {
                 audioHelper.PlayRandomClip();
+
+                if (enemyFullscreenEffect != null) enemyFullscreenEffect.PlayOnDetectCycle();
             }
 
             hasStoppedFollowing = false;
