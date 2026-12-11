@@ -89,7 +89,7 @@ Material:
     - _AlphaToMask: 0
     - _Alpha_Multiplier: 1
     - _Apparent_Diameter: 0
-    - _Apparent_Size: 0.067419656
+    - _Apparent_Size: 0.10872555
     - _Blend: 0
     - _BlendModePreserveSpecular: 1
     - _BumpScale: 1
@@ -99,7 +99,7 @@ Material:
     - _Cutoff: 0.5
     - _DetailAlbedoMapScale: 1
     - _DetailNormalMapScale: 1
-    - _Distance: 18.760067
+    - _Distance: 25.534477
     - _DstBlend: 0
     - _DstBlendAlpha: 0
     - _EnvironmentReflections: 1
@@ -123,7 +123,7 @@ Material:
     - _Parallax: 0.005
     - _Pinch: 1
     - _Pinch_Multiplier: 0.02
-    - _Pinch_Strength_Multiplier: 0.5
+    - _Pinch_Strength_Multiplier: 0.2
     - _QueueOffset: 0
     - _ReceiveShadows: 1
     - _Ripple: 0
@@ -134,7 +134,7 @@ Material:
     - _SpecularHighlights: 1
     - _SrcBlend: 1
     - _SrcBlendAlpha: 1
-    - _Strength: 0.3146366
+    - _Strength: 0.4813939
     - _Surface: 0
     - _Twirl: 1
     - _Twirl_Strength_Multiplier: 10
@@ -143,11 +143,11 @@ Material:
     - _s: 0
     m_Colors:
     - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
-    - _Center: {r: 0.527769, g: 0.49709806, b: 0, a: 0}
+    - _Center: {r: 1.3176094, g: 0.39376563, b: 0, a: 0}
     - _Color: {r: 1, g: 1, b: 1, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
     - _Lerp: {r: 1, g: -1, b: 0, a: 0}
-    - _Position: {r: 914.6237, g: 412.5914, b: 18.71765, a: 0}
+    - _Position: {r: 2283.4172, g: 326.82547, b: 11.479973, a: 0}
     - _Smoothstep: {r: 0, g: 1, b: 0, a: 0}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
   m_BuildTextureStacks: []

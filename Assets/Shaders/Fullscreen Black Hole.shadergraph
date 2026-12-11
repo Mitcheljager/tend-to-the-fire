@@ -403,6 +403,9 @@
         },
         {
             "m_Id": "d4e101cdf2e04102a1f276cfa54f58f9"
+        },
+        {
+            "m_Id": "947b67a4ccaf4b43b3e3b0407461808f"
         }
     ],
     "m_StickyNoteDatas": [],
@@ -780,9 +783,9 @@
             },
             "m_InputSlot": {
                 "m_Node": {
-                    "m_Id": "928ddf19b152463d8134f3283ffc0513"
+                    "m_Id": "b6d043a9072a4530a551fcda0d33a29e"
                 },
-                "m_SlotId": 2
+                "m_SlotId": 1
             }
         },
         {
@@ -1313,20 +1316,6 @@
             "m_InputSlot": {
                 "m_Node": {
                     "m_Id": "09c0f10bf03d4c84ab7eeb7034ccbfb6"
-                },
-                "m_SlotId": 1
-            }
-        },
-        {
-            "m_OutputSlot": {
-                "m_Node": {
-                    "m_Id": "928ddf19b152463d8134f3283ffc0513"
-                },
-                "m_SlotId": 3
-            },
-            "m_InputSlot": {
-                "m_Node": {
-                    "m_Id": "b6d043a9072a4530a551fcda0d33a29e"
                 },
                 "m_SlotId": 1
             }
@@ -3380,7 +3369,7 @@
     "m_ObjectId": "18404c92b3d24dafa4424317d3564657",
     "m_Title": "Effect center mask",
     "m_Position": {
-        "x": -893.9998779296875,
+        "x": -893.9999389648438,
         "y": 1229.0
     }
 }
@@ -3846,16 +3835,16 @@
     "m_Type": "UnityEditor.ShaderGraph.PropertyNode",
     "m_ObjectId": "2132e758a63b41bf9afcaf141d63367a",
     "m_Group": {
-        "m_Id": "7b072a2cd01b4621b3d9cd16fd082f9f"
+        "m_Id": "947b67a4ccaf4b43b3e3b0407461808f"
     },
     "m_Name": "Property",
     "m_DrawState": {
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -232.0000457763672,
-            "y": -696.0001220703125,
-            "width": 147.9999542236328,
+            "x": -271.0,
+            "y": -848.9999389648438,
+            "width": 148.0,
             "height": 34.0
         }
     },
@@ -4585,8 +4574,8 @@
     "m_ObjectId": "333ffeba433341ce98c30a535d549858",
     "m_Title": "Effect type",
     "m_Position": {
-        "x": -2773.000244140625,
-        "y": -325.00018310546877
+        "x": -2772.999755859375,
+        "y": -324.99993896484377
     }
 }
 
@@ -5305,8 +5294,8 @@
     "m_ObjectId": "404c50138f1b4cf39f43738ca61250ad",
     "m_Title": "Effect center",
     "m_Position": {
-        "x": -3296.000244140625,
-        "y": -1136.0001220703125
+        "x": -3295.999755859375,
+        "y": -1135.9998779296875
     }
 }
 
@@ -5563,17 +5552,17 @@
     "m_Type": "UnityEditor.ShaderGraph.SubtractNode",
     "m_ObjectId": "46df4352625f4badae3d89bf248b7380",
     "m_Group": {
-        "m_Id": "7b072a2cd01b4621b3d9cd16fd082f9f"
+        "m_Id": "947b67a4ccaf4b43b3e3b0407461808f"
     },
     "m_Name": "Subtract",
     "m_DrawState": {
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -62.000022888183597,
-            "y": -775.0000610351563,
-            "width": 125.99996948242188,
-            "height": 118.00006103515625
+            "x": -101.99999237060547,
+            "y": -856.9999389648438,
+            "width": 125.99998474121094,
+            "height": 118.0
         }
     },
     "m_Slots": [
@@ -6214,9 +6203,9 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": 95.99996948242188,
-            "y": -1028.0,
-            "width": 208.0,
+            "x": 373.0,
+            "y": -1037.0001220703125,
+            "width": 208.00006103515626,
             "height": 312.0
         }
     },
@@ -7682,7 +7671,7 @@
     "m_Title": "Alpha",
     "m_Position": {
         "x": -543.0,
-        "y": 520.0
+        "y": 519.9998779296875
     }
 }
 
@@ -7786,7 +7775,7 @@
     "m_Title": "Pinch UV (https://gamedev.stackexchange.com/questions/210251/creating-a-pinch-distortion-shader)",
     "m_Position": {
         "x": -1478.0001220703125,
-        "y": -1087.0001220703125
+        "y": -1096.0
     }
 }
 
@@ -8784,17 +8773,17 @@
     "m_Type": "UnityEditor.ShaderGraph.SmoothstepNode",
     "m_ObjectId": "928ddf19b152463d8134f3283ffc0513",
     "m_Group": {
-        "m_Id": "7b072a2cd01b4621b3d9cd16fd082f9f"
+        "m_Id": "947b67a4ccaf4b43b3e3b0407461808f"
     },
     "m_Name": "Smoothstep",
     "m_DrawState": {
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": 95.99996948242188,
-            "y": -595.0000610351563,
-            "width": 208.0,
-            "height": 326.0
+            "x": 117.00003051757813,
+            "y": -849.0000610351563,
+            "width": 152.0,
+            "height": 142.00006103515626
         }
     },
     "m_Slots": [
@@ -8815,7 +8804,7 @@
         "curve"
     ],
     "m_Precision": 0,
-    "m_PreviewExpanded": true,
+    "m_PreviewExpanded": false,
     "m_DismissedVersion": 0,
     "m_PreviewMode": 0,
     "m_CustomColors": {
@@ -8829,8 +8818,8 @@
     "m_ObjectId": "92a7a0c1e28649f9a963204d78bda407",
     "m_Title": "Depth I haven't worked out yet",
     "m_Position": {
-        "x": -999.0000610351563,
-        "y": -2597.000244140625
+        "x": -998.9998779296875,
+        "y": -2596.999755859375
     }
 }
 
@@ -8910,6 +8899,17 @@
     "m_EnumValues": [
         0
     ]
+}
+
+{
+    "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.GroupData",
+    "m_ObjectId": "947b67a4ccaf4b43b3e3b0407461808f",
+    "m_Title": "Unused",
+    "m_Position": {
+        "x": -296.0,
+        "y": -916.0
+    }
 }
 
 {
@@ -9984,7 +9984,7 @@
     "m_ObjectId": "b47c124ff1924b4fbd068961f74827d8",
     "m_Title": "Hide when facing away",
     "m_Position": {
-        "x": -3600.000244140625,
+        "x": -3599.999755859375,
         "y": 292.0
     }
 }
@@ -10110,10 +10110,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": 325.99993896484377,
-            "y": -697.0000610351563,
-            "width": 208.0,
-            "height": 302.0000305175781
+            "x": 373.0,
+            "y": -698.0000610351563,
+            "width": 208.00006103515626,
+            "height": 301.9999694824219
         }
     },
     "m_Slots": [
@@ -11172,8 +11172,8 @@
     "m_ObjectId": "d4e101cdf2e04102a1f276cfa54f58f9",
     "m_Title": "UNFINISHED Ripple",
     "m_Position": {
-        "x": -742.9998779296875,
-        "y": -1835.0
+        "x": -742.9999389648438,
+        "y": -1834.9998779296875
     }
 }
 
@@ -12848,10 +12848,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": 556.9999389648438,
-            "y": -829.0,
-            "width": 208.0,
-            "height": 301.99993896484377
+            "x": 604.0,
+            "y": -830.0000610351563,
+            "width": 208.0001220703125,
+            "height": 302.0
         }
     },
     "m_Slots": [
