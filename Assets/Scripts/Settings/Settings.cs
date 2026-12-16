@@ -24,14 +24,16 @@ public enum SettingsKey {
     BindingInteract,
     BindingFocus,
     BindingDrop,
+    InvertCameraX,
+    InvertCameraY
 }
 
 public static class Settings {
-    public static bool IsSettingBoolEnabled(SettingsKey key) {
+    public static bool GetSettingsBool(SettingsKey key) {
         return GetSettingInt(key, 0) > 0;
     }
 
-    public static void ToggleSettingBool(SettingsKey key, bool value) {
+    public static void SetSettingsBool(SettingsKey key, bool value) {
         PlayerPrefs.SetInt(key.ToString(), value ? 1 : 0);
     }
 

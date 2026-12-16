@@ -9,7 +9,7 @@ public class Checkbox : MonoBehaviour {
     private bool initialValueSet = false;
 
     void OnEnable() {
-        SetValue(Settings.IsSettingBoolEnabled(key));
+        SetValue(Settings.GetSettingsBool(key));
 
         initialValueSet = true;
     }
@@ -31,7 +31,7 @@ public class Checkbox : MonoBehaviour {
     }
 
     public void SetValue(bool value) {
-        Settings.ToggleSettingBool(key, value);
+        Settings.SetSettingsBool(key, value);
 
         active = value;
 

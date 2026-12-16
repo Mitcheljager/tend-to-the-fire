@@ -44,12 +44,12 @@ public class ControlsSettings : UserSettings {
     private PlayerCamera playerCamera;
 
     void OnValidate() {
-        ApplySensitivity();
+        ApplyCameraSettings();
         ApplyBindings();
     }
 
     void Start() {
-        ApplySensitivity();
+        ApplyCameraSettings();
         ApplyBindings();
     }
 
@@ -63,16 +63,18 @@ public class ControlsSettings : UserSettings {
     }
 
     public override void PossibilyUpdateFromEvent(SettingsKey key) {
-        if (key == SettingsKey.MouseSensitivity && key == SettingsKey.ControllerSensitivity) ApplySensitivity();
+        if (key == SettingsKey.MouseSensitivity || key == SettingsKey.ControllerSensitivity || key == SettingsKey.InvertCameraX || key == SettingsKey.InvertCameraY) ApplyCameraSettings();
         if (key.ToString().Contains("Binding")) ApplyBindings();
     }
 
-    public void ApplySensitivity() {
+    public void ApplyCameraSettings() {
         if (playerCamera == null) playerCamera = FindFirstObjectByType<PlayerCamera>();
         if (playerCamera == null) return;
 
         playerCamera.mouseSensitivity = Mathf.Max(Settings.GetSettingInt(SettingsKey.MouseSensitivity, 25) / 10f, 0.01f);
         playerCamera.controllerSensitivity = Mathf.Max(Settings.GetSettingInt(SettingsKey.ControllerSensitivity, 50) * 2f, 0.01f);
+        playerCamera.invertX = Settings.GetSettingsBool(SettingsKey.InvertCameraX);
+        playerCamera.invertY = Settings.GetSettingsBool(SettingsKey.InvertCameraY);
     }
 
     public void RemoveBindings() {

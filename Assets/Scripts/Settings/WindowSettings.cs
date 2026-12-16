@@ -20,6 +20,6 @@ public class WindowSettings : UserSettings {
     }
 
     public void SetVSyncCount() {
-        QualitySettings.vSyncCount = Settings.IsSettingBoolEnabled(SettingsKey.VSync) ? 1 : 0;
+        QualitySettings.vSyncCount = Settings.GetSettingsBool(SettingsKey.VSync) ? 1 : 0;
     }
 }

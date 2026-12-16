@@ -7,6 +7,8 @@ public class PlayerCamera : MonoBehaviour {
     public float mouseSensitivity = 25f;
     public float controllerSensitivity = 25f;
     public int cameraAngleRestingLimit = 60;
+    public bool invertX = false;
+    public bool invertY = false;
     [Header("Components")]
     public Transform playerBody;
     public PlayerState playerState;
@@ -44,16 +46,19 @@ public class PlayerCamera : MonoBehaviour {
         bool isUsingMouse = lookInput.activeControl != null && lookInput.activeControl.device is Mouse;
         Vector2 look = lookInput.ReadValue<Vector2>() * (isUsingMouse ? mouseSensitivity : controllerSensitivity) * Time.deltaTime;
 
-        xRotation -= look.y;
+        float lookX = look.x * (invertX ? -1 : 1);
+        float lookY = look.y * (invertY ? -1 : 1);
+
+        xRotation -= lookY;
         xRotation = Mathf.Clamp(xRotation, -90f, 90f);
 
         if (playerRest.isResting) {
-            yRotation = Mathf.Clamp(yRotation + look.x, rotationLimitCenter - cameraAngleRestingLimit, rotationLimitCenter + cameraAngleRestingLimit);
+            yRotation = Mathf.Clamp(yRotation + lookX, rotationLimitCenter - cameraAngleRestingLimit, rotationLimitCenter + cameraAngleRestingLimit);
             playerBody.localRotation = Quaternion.Euler(0f, yRotation, 0f);
         }
 
         transform.localRotation = Quaternion.Euler(xRotation, 0f, 0f);
-        playerBody.Rotate(Vector3.up * look.x);
+        playerBody.Rotate(Vector3.up * lookX);
     }
 
     public bool IsInViewAngleOfPlayer(Vector3 position, float angleBuffer = 0f) {
