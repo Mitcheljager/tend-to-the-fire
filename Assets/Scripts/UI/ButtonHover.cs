@@ -32,7 +32,7 @@ public class ButtonHover : MonoBehaviour, IPointerEnterHandler, IPointerExitHand
     }
 
     public void OnPointerExit(PointerEventData eventData) {
-        EventSystem.current.SetSelectedGameObject(EventSystem.current.firstSelectedGameObject);
+        EventSystem.current.SetSelectedGameObject(null);
     }
 
     private void Set() {
