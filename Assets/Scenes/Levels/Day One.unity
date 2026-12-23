@@ -389344,22 +389344,6 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 19
       objectReference: {fileID: 0}
-    - target: {fileID: 3154976303384681480, guid: 6b2e21440f856834ca7b698ce3677fb1, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.9837253
-      objectReference: {fileID: 0}
-    - target: {fileID: 3154976303384681480, guid: 6b2e21440f856834ca7b698ce3677fb1, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3154976303384681480, guid: 6b2e21440f856834ca7b698ce3677fb1, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0.179679
-      objectReference: {fileID: 0}
-    - target: {fileID: 3154976303384681480, guid: 6b2e21440f856834ca7b698ce3677fb1, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
     - target: {fileID: 3296706098152918446, guid: 6b2e21440f856834ca7b698ce3677fb1, type: 3}
       propertyPath: m_PropertySheet.m_Float.m_Array.Array.size
       value: 1
