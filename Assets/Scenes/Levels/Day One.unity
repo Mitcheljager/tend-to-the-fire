@@ -389328,6 +389328,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 89521092436034187, guid: 6b2e21440f856834ca7b698ce3677fb1, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1137660518567495282, guid: 6b2e21440f856834ca7b698ce3677fb1, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1697651631559239793, guid: 6b2e21440f856834ca7b698ce3677fb1, type: 3}
       propertyPath: m_Layer
       value: 19
@@ -389343,6 +389351,10 @@ PrefabInstance:
     - target: {fileID: 3144721100678886408, guid: 6b2e21440f856834ca7b698ce3677fb1, type: 3}
       propertyPath: m_Layer
       value: 19
+      objectReference: {fileID: 0}
+    - target: {fileID: 3187500279804081527, guid: 6b2e21440f856834ca7b698ce3677fb1, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3296706098152918446, guid: 6b2e21440f856834ca7b698ce3677fb1, type: 3}
       propertyPath: m_PropertySheet.m_Float.m_Array.Array.size
@@ -389375,6 +389387,10 @@ PrefabInstance:
     - target: {fileID: 6459296765864359991, guid: 6b2e21440f856834ca7b698ce3677fb1, type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6757775685406416232, guid: 6b2e21440f856834ca7b698ce3677fb1, type: 3}
+      propertyPath: m_CastShadows
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8245429270347958207, guid: 6b2e21440f856834ca7b698ce3677fb1, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
