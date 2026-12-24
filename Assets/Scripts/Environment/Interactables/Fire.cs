@@ -3,6 +3,7 @@ using System.Linq;
 using UnityEngine;
 using UnityEngine.AI;
 using UnityEngine.InputSystem;
+using Random=UnityEngine.Random;
 
 public class Fire : Interactable {
     [Separator]
@@ -135,6 +136,7 @@ public class Fire : Interactable {
         GameObject fuelObject = GameObject.Instantiate(fuelPrefab, transform.position, Quaternion.identity);
         fuelObject.name = "Prefab created fuel";
         fuelObject.transform.parent = transform;
+        fuelObject.transform.rotation = Quaternion.Euler(0, Random.Range(0, 360f), 0);
 
         Fuel fuel = fuelObject.GetComponent<Fuel>();
         fuel.currentFuel = fuel.maxFuel;
