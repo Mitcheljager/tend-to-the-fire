@@ -105,7 +105,7 @@ MonoBehaviour:
   minimumScale: {x: 1, y: 1, z: 1}
   maximumScale: {x: 1, y: 1, z: 1}
   uniform: 1
-  scaleRange: {x: 0.9, y: 1.35}
+  uniformScaleRange: {x: 0.9, y: 1.1}
 --- !u!1 &7042457317238417312
 GameObject:
   m_ObjectHideFlags: 0
@@ -163,6 +163,8 @@ MonoBehaviour:
   weight: 2
   materialRenderers:
   - {fileID: 5046733453766902505}
+  meshGameObject: {fileID: 3007533238936613417}
+  distancePerSecond: 10
   currentFuel: 0
   currentFuelNormalized: 1
 --- !u!65 &1795887789496423131

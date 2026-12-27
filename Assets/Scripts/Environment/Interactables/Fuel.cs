@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections;
 
 public class Fuel : Interactable {
     [Separator]
@@ -6,6 +7,9 @@ public class Fuel : Interactable {
     public float smotherIncrease = 0.5f;
     public float weight = 0f;
     public Renderer[] materialRenderers;
+    [Header("Animation")]
+    public GameObject meshGameObject;
+    public float distancePerSecond = 1f;
     [Header("State")]
     [Fade] public float currentFuel = 0;
     [Fade] [Range(0f, 1f)] public float currentFuelNormalized = 1f;
@@ -24,6 +28,8 @@ public class Fuel : Interactable {
 
     public override void Interact() {
         Debug.Log("Pick up");
+
+        StartCoroutine(AnimateToInventory());
 
         playerInventory.PickUpFuel(this);
     }
@@ -49,5 +55,27 @@ public class Fuel : Interactable {
         foreach (Renderer renderer in materialRenderers) {
             renderer.material.SetFloat("_Current_Value", 1f - multiplier);
         }
+    }
+
+    private IEnumerator AnimateToInventory() {
+        Vector3 startPosition = transform.position;
+        Quaternion startRotation = transform.rotation;
+
+        GameObject clonedObject = Instantiate(meshGameObject);
+
+        clonedObject.transform.position = startPosition;
+        clonedObject.transform.rotation = startRotation;
+
+        clonedObject.SetActive(true);
+
+        while(Vector3.Distance(clonedObject.transform.position, playerInventory.transform.position) > 0.01f) {
+            clonedObject.transform.position = Vector3.MoveTowards(clonedObject.transform.position, playerInventory.transform.position, distancePerSecond * Time.deltaTime);
+
+            yield return null;
+        }
+
+        Debug.Log("End lerp");
+
+        Destroy(clonedObject);
     }
 }
