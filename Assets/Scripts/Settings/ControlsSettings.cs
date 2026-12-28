@@ -6,6 +6,7 @@ public class ControlsSettings : UserSettings {
     public bool isUsingKeyboard = false;
 
     private PlayerCamera playerCamera;
+    private Controls controls = new Controls();
 
     void OnValidate() {
         ApplyCameraSettings();
@@ -20,8 +21,8 @@ public class ControlsSettings : UserSettings {
     void Update() {
         bool wasUsingKeyboard = isUsingKeyboard;
 
-        if (new Controls().keyboard != null && new Controls().keyboard.anyKey.wasPressedThisFrame) isUsingKeyboard = true;
-        if (new Controls().gamepad != null && new Controls().gamepad.wasUpdatedThisFrame) isUsingKeyboard = false;
+        if (controls.keyboard != null && controls.keyboard.anyKey.wasPressedThisFrame) isUsingKeyboard = true;
+        if (controls.gamepad != null && controls.gamepad.wasUpdatedThisFrame) isUsingKeyboard = false;
 
         if (wasUsingKeyboard != isUsingKeyboard) ApplyBindings();
     }
