@@ -1,3 +1,4 @@
+using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
@@ -113,11 +114,9 @@ public class Fire : Interactable {
 
         Fuel fuel = playerInventory.carryingFuel[0];
 
-        playerInventory.UseFuel(fuel, this);
+        StartCoroutine(AnimateFuelToFire(fuel));
 
-        fireEffects.BurstEmbers(Mathf.Min((activeFuel.Count - 1) * Mathf.CeilToInt(fuel.maxFuel / 10), 5));
-        fireSmother.AddSmother(fuel);
-        fireAudio.audioHelperWoosh.PlayRandomClip();
+        playerInventory.UseFuel(fuel, this, false);
     }
 
     public void AddEditorFuel(float amount, float smotherIncrease = 0.1f) {
@@ -142,5 +141,32 @@ public class Fire : Interactable {
         fuel.currentFuel = fuel.maxFuel;
 
         activeFuel.Add(fuel);
+    }
+
+    private IEnumerator AnimateFuelToFire(Fuel fuel) {
+        Vector3 startPosition = fuel.transform.position;
+        Quaternion startRotation = fuel.transform.rotation;
+
+        GameObject meshGameObject = fuel.meshGameObject;
+        GameObject clonedObject = Instantiate(meshGameObject);
+
+        clonedObject.transform.position = startPosition;
+        clonedObject.transform.rotation = startRotation;
+
+        fuel.SetMeshesActive(false);
+        clonedObject.SetActive(true);
+
+        while(Vector3.Distance(transform.position, clonedObject.transform.position) > 0.01f) {
+            clonedObject.transform.position = Vector3.MoveTowards(clonedObject.transform.position, transform.position, fuel.distancePerSecond * Time.deltaTime);
+
+            yield return null;
+        }
+
+        Destroy(clonedObject);
+        fuel.meshGameObject.SetActive(true);
+
+        fireEffects.BurstEmbers(Mathf.Min((activeFuel.Count - 1) * Mathf.CeilToInt(fuel.maxFuel / 10), 5));
+        fireSmother.AddSmother(fuel);
+        fireAudio.audioHelperWoosh.PlayRandomClip();
     }
 }

@@ -47,6 +47,10 @@ public class Fuel : Interactable {
         Destroy(gameObject);
     }
 
+    public void SetMeshesActive(bool state) {
+        foreach(GameObject mesh in meshes) mesh.SetActive(state);
+    }
+
     private void SetMaterial() {
         float multiplier = 1f / maxFuel * currentFuel;
 
@@ -73,8 +77,6 @@ public class Fuel : Interactable {
 
             yield return null;
         }
-
-        Debug.Log("End lerp");
 
         Destroy(clonedObject);
     }

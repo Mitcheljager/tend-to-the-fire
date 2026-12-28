@@ -35,17 +35,17 @@ public class PlayerInventory : MonoBehaviour {
     public void PickUpFuel(Fuel fuel) {
         carryingFuel.Add(fuel);
 
-        SetFuelMeshesActive(fuel, false);
+        fuel.SetMeshesActive(false);
         fuel.interactableCollider.enabled = false;
 
         fuel.transform.parent = transform;
         fuel.transform.localPosition = Vector3.zero;
     }
 
-    public void UseFuel(Fuel fuel, Fire fire) {
+    public void UseFuel(Fuel fuel, Fire fire, bool setMeshes = true) {
         carryingFuel.Remove(fuel);
 
-        SetFuelMeshesActive(fuel, true);
+        if (setMeshes) fuel.SetMeshesActive(true);
 
         fuel.transform.parent = fire.transform;
         fuel.transform.localPosition = Vector3.zero;
@@ -71,14 +71,10 @@ public class PlayerInventory : MonoBehaviour {
                 floorPosition.z + Random.Range(-dropRandomPositionRange, dropRandomPositionRange)
             );
 
-            SetFuelMeshesActive(fuel, true);
+            fuel.SetMeshesActive(true);
             fuel.interactableCollider.enabled = true;
         }
 
         carryingFuel.Clear();
-    }
-
-    private void SetFuelMeshesActive(Fuel fuel, bool state) {
-        foreach(GameObject mesh in fuel.meshes) mesh.SetActive(state);
     }
 }
