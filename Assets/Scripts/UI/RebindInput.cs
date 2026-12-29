@@ -11,7 +11,6 @@ public class RebindInput : MonoBehaviour {
     public bool allowMouse = true;
 
     private bool isAwaitingBinding = false;
-    private Controls controls = new Controls();
 
     void OnDisable() {
         SetBinding(Settings.GetSettingString(key, defaultBinding));
@@ -23,9 +22,9 @@ public class RebindInput : MonoBehaviour {
 
     void Update() {
         if (!isAwaitingBinding) return;
-        if (controls.keyboard == null) return;
+        if (new Controls().keyboard == null) return;
 
-        foreach (KeyControl key in controls.keyboard.allKeys) {
+        foreach (KeyControl key in new Controls().keyboard.allKeys) {
             if ((key == null || !key.wasReleasedThisFrame)) continue;
 
             SetBinding(key.name);
@@ -34,7 +33,7 @@ public class RebindInput : MonoBehaviour {
 
         if (!allowMouse) return;
 
-        foreach (ButtonControl control in controls.mouseControls) {
+        foreach (ButtonControl control in new Controls().mouseControls) {
             if ((control == null || !control.wasReleasedThisFrame)) continue;
 
             SetBinding(control.name);
@@ -53,7 +52,7 @@ public class RebindInput : MonoBehaviour {
     public void SetBinding(string binding) {
         Settings.SetSettingString(key, binding);
 
-        text.text = controls.getButtonDisplayOverride(binding);
+        text.text = new Controls().getButtonDisplayOverride(binding);
 
         isAwaitingBinding = false;
 
@@ -63,7 +62,7 @@ public class RebindInput : MonoBehaviour {
     private IEnumerator DelayIsAwaitingBinding() {
         yield return new WaitForEndOfFrame();
 
-        while(controls.keyboard.anyKey.IsPressed()) {
+        while(new Controls().keyboard.anyKey.IsPressed()) {
             yield return new WaitForEndOfFrame();
         }
 

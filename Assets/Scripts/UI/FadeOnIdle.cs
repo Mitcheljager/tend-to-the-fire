@@ -7,10 +7,9 @@ public class FadeOnIdle : MonoBehaviour {
 
     private float currentIdleTime = 0f;
     private bool isCurrentlyIdle = false;
-    private Controls controls = new Controls();
 
     void Update() {
-        if (controls.keyboard != null && controls.keyboard.anyKey.wasPressedThisFrame || controls.mouse != null && controls.mouse.delta.magnitude > 0.01f || controls.gamepad != null && controls.gamepad.wasUpdatedThisFrame) {
+        if (new Controls().keyboard != null && new Controls().keyboard.anyKey.wasPressedThisFrame || new Controls().mouse != null && new Controls().mouse.delta.magnitude > 0.01f || new Controls().gamepad != null && new Controls().gamepad.wasUpdatedThisFrame) {
             if (!isCurrentlyIdle) return;
 
             currentIdleTime = 0f;
