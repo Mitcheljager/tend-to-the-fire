@@ -21,6 +21,12 @@ public class PauseMenu : MonoBehaviour {
         if (pauseInput.WasPressedThisFrame()) TogglePause();
     }
 
+    void OnDestroy() {
+        playingAudioSourcesOnPause.Clear();
+
+        if (isPaused) TogglePause();
+    }
+
     public void TogglePause() {
         if ((isPaused || !pauseable) && !UIscreenManager.IsOnInitialUIScreen()) {
             UIscreenManager.Reset();

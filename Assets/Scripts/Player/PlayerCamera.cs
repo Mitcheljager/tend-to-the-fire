@@ -61,6 +61,10 @@ public class PlayerCamera : MonoBehaviour {
         playerBody.Rotate(Vector3.up * lookX);
     }
 
+    void OnDestroy() {
+        Cursor.lockState = CursorLockMode.None;
+    }
+
     public bool IsInViewAngleOfPlayer(Vector3 position, float angleBuffer = 0f) {
         Vector3 direction = (position - thisCamera.transform.position).normalized;
         float currentViewAngle = Vector3.Angle(direction, Camera.main.transform.forward);

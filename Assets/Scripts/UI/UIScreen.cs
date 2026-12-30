@@ -3,6 +3,10 @@ using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
 public class UIScreen : MonoBehaviour {
+    void OnEnable() {
+        Cursor.lockState = CursorLockMode.None;
+    }
+
     void Start() {
         Show();
     }
