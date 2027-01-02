@@ -2375731,7 +2375731,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4963004649107973947, guid: 02ca45a9b856e0547bb62c1767c17858, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

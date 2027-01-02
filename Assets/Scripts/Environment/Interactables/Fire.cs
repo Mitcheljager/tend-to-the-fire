@@ -35,6 +35,7 @@ public class Fire : Interactable {
     [Fade] public float currentTotalSafetyRange = 0f;
 
     private PlayerInventory playerInventory;
+    private float lastFuelRotation = 0f;
 
     void OnDrawGizmos() {
         Gizmos.color = Color.orange;
@@ -109,10 +110,22 @@ public class Fire : Interactable {
         activeFuel = activeFuel.Where(fuel => fuel.currentFuel > 0).ToList();
     }
 
+    private void ApplyRandomRotationToFuel(Fuel fuel) {
+        float randomRotation = Random.Range(0, 360f);
+
+        if (Mathf.Abs(randomRotation - lastFuelRotation) < 30f) randomRotation += 30f;
+
+        lastFuelRotation = randomRotation;
+
+        fuel.transform.rotation = Quaternion.Euler(0f, randomRotation, 0f);
+    }
+
     private void AddFuelFromPlayerInventory() {
         if (!playerInventory.IsCarryingAnyFuel()) return;
 
         Fuel fuel = playerInventory.carryingFuel[0];
+
+        ApplyRandomRotationToFuel(fuel);
 
         StartCoroutine(AnimateFuelToFire(fuel));
 
